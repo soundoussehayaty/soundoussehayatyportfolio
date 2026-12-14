@@ -1,45 +1,594 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Menu from '../components/Menu.astro';
-import StickyHeader from '../components/StickyHeader.astro';
-import FeaturedArticle from '../components/FeaturedArticle.astro';
-import Sidebar from '../components/Sidebar.astro';
 
-const posts = await getCollection('posts', ({ data }) => data.featured);
-const featured = await getCollection('featured');
-
-const pinned = posts[0];
-posts.sort((a, b) => +b.data.date - +a.data.date);
+const categories = [
+  {
+    id: 'policy',
+    title: 'Policy & Public Affairs',
+    description: 'Policy research, political analysis and institutional affairs.',
+    detail: 'Public policy, political risk, institutional analysis and evidence-led policy research.',
+  },
+  {
+    id: 'journalism',
+    title: 'Journalism & Editorial',
+    description: 'Reporting, investigations and independent writing.',
+    detail: 'Editorial work, political commentary, investigative research and long-form publications.',
+  },
+  {
+    id: 'communications',
+    title: 'Public Relations & Communications',
+    description: 'Communication strategy, media relations and public engagement.',
+    detail: 'Strategic communications, public relations, marketing and stakeholder engagement.',
+  },
+  {
+    id: 'research',
+    title: 'Academic Research',
+    description: 'Empirical research, methodology and scholarly writing.',
+    detail: 'Independent research, qualitative and quantitative methods, working papers and academic publications.',
+  },
+  {
+    id: 'events',
+    title: 'Event Management',
+    description: 'Conferences, coordination and international engagements.',
+    detail: 'Event coordination, conference participation, moderation and professional engagements.',
+  },
+  {
+    id: 'digital',
+    title: 'Digital Projects',
+    description: 'Digital strategy, website coordination and creative initiatives.',
+    detail: 'Website coordination, digital communication and interdisciplinary technology projects.',
+  },
+  {
+    id: 'consulting',
+    title: 'Consulting & Strategy',
+    description: 'Strategic analysis, market research and organisational development.',
+    detail: 'Research-led strategic analysis, market intelligence and organisational research.',
+  },
+  {
+    id: 'workshops',
+    title: 'Workshop Facilitation',
+    description: 'Interactive learning, moderation and knowledge exchange.',
+    detail: 'Workshop development, discussion facilitation and collaborative learning.',
+  },
+];
 ---
 
 <BaseLayout>
-  <div class="blog">
-    <Menu />
-    <StickyHeader
-      title="Self"
-      pinnedLabel="Pinned Issue"
-      pageNumber={pinned?.data.pageNumber ?? 'NO. 01'}
-    />
+  <div class="portfolio-shell" id="home">
+    <aside class="identity-sidebar">
+      <div>
+        <p class="sidebar-label">Independent Practice</p>
 
-    <div class="blog-header-container">
-      {
-        posts.map((post) => (
-          <FeaturedArticle
-            bigTitle={post.data.bigTitle}
-            date={post.data.date}
-            emphasis={post.data.emphasis}
-            headline={post.data.headline}
-            cover={post.data.cover}
-            author={post.data.author}
-            readTime={post.data.readTime}
-            excerpt={post.data.excerpt}
-            href={`/blog/${post.id}`}
-          />
-        ))
-      }
-    </div>
+        <a class="identity-name" href="#profile">
+          Soundousse
+          <br />
+          Hayaty
+        </a>
 
-    <Sidebar entries={featured} />
+        <a class="profile-link" href="#profile">
+          Profile & Curriculum Vitae ↗
+        </a>
+
+        <nav class="portfolio-navigation" aria-label="Main navigation">
+          <a href="#home">01 — Home</a>
+          <a href="#practice">02 — Areas of Practice</a>
+          <a href="#stories">03 — Latest Stories</a>
+          <a href="#profile">04 — Profile</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <p>Frankfurt am Main</p>
+        <p>Research · Ideas · Practice</p>
+      </div>
+    </aside>
+
+    <main class="portfolio-main">
+      <header class="portfolio-header" id="practice">
+        <p class="eyebrow">Research · Professional Practice</p>
+        <h1>Areas of Practice</h1>
+        <p class="intro">
+          An interdisciplinary portfolio of research, writing, strategic
+          communication and professional practice.
+        </p>
+      </header>
+
+      <section class="practice-grid" aria-label="Professional categories">
+        {
+          categories.map((category, index) => (
+            <a
+              class="practice-tile"
+              href={`#practice-${category.id}`}
+              style={`--order: ${index}`}
+            >
+              <div class="tile-top">
+                <span>{String(index + 1).padStart(2, '0')}</span>
+                <span class="tile-arrow" aria-hidden="true">↗</span>
+              </div>
+
+              <div class="tile-content">
+                <h2>{category.title}</h2>
+                <div class="tile-reveal">
+                  <p>{category.description}</p>
+                </div>
+              </div>
+            </a>
+          ))
+        }
+      </section>
+
+      <section class="stories-section" id="stories">
+        <div class="section-heading">
+          <p class="eyebrow">Recent Developments</p>
+          <h2>Latest Stories</h2>
+        </div>
+
+        <div class="stories-grid">
+          <article class="featured-story">
+            <p class="story-label">Featured / Political Economy</p>
+            <h3>The Political Economy of <em>Exit Liquidity</em></h3>
+            <p>
+              Financial inclusion and the redistribution of
+              institutional risk.
+            </p>
+            <span class="story-status">
+              December 2026 · Under editorial review
+            </span>
+          </article>
+
+          <article class="secondary-story">
+            <p class="eyebrow">Ongoing Research</p>
+            <h3>The Right to Reverse Automation</h3>
+            <p>Institutional dependency and public digital infrastructure.</p>
+          </article>
+
+          <article class="secondary-story">
+            <p class="eyebrow">Professional News</p>
+            <h3>EPIS Thinktank Fellowship</h3>
+            <p>Foreign affairs and security policy.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="practice-details">
+        <div class="section-heading">
+          <p class="eyebrow">Professional Portfolio</p>
+          <h2>Explore My Work</h2>
+        </div>
+
+        {
+          categories.map((category, index) => (
+            <article
+              class="practice-detail"
+              id={`practice-${category.id}`}
+            >
+              <span class="detail-number">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <div>
+                <h3>{category.title}</h3>
+                <p>{category.detail}</p>
+              </div>
+            </article>
+          ))
+        }
+      </section>
+
+      <section class="profile-section" id="profile">
+        <p class="eyebrow">Personal Profile</p>
+        <h2>Soundousse Hayaty</h2>
+        <p>
+          Political Science student and interdisciplinary researcher
+          based in Frankfurt am Main, with interests in political
+          economy, public policy and institutional power.
+        </p>
+      </section>
+
+      <footer class="portfolio-footer">
+        <span>Soundousse Hayaty</span>
+        <a href="#home">Back to top ↑</a>
+      </footer>
+    </main>
   </div>
 </BaseLayout>
+
+<style>
+  .portfolio-shell {
+    --paper: #f7f2e9;
+    --wine: #50202c;
+    --ink: #342a26;
+    --rule: #bcad9f;
+    --tile: #efe6d9;
+    --editorial-font: 'Newsreader', Georgia, serif;
+
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    min-height: 100vh;
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  .identity-sidebar {
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+    padding: 38px 28px;
+    background: var(--wine);
+    color: var(--paper);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .sidebar-label,
+  .eyebrow,
+  .story-label {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+  }
+
+  .identity-name {
+    display: block;
+    font-family: var(--editorial-font);
+    font-size: 38px;
+    line-height: 0.95;
+    font-weight: 500;
+    margin: 30px 0 14px;
+    text-decoration: none;
+  }
+
+  .profile-link {
+    display: inline-block;
+    font-size: 12px;
+    text-decoration: none;
+    opacity: 0.85;
+  }
+
+  .portfolio-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #94717a;
+  }
+
+  .portfolio-navigation a {
+    font-size: 13px;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+  }
+
+  .portfolio-navigation a:hover {
+    transform: translateX(6px);
+  }
+
+  .sidebar-footer {
+    font-size: 11px;
+    line-height: 1.6;
+    opacity: 0.75;
+  }
+
+  .portfolio-main {
+    min-width: 0;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 48px clamp(24px, 4vw, 72px);
+  }
+
+  .eyebrow {
+    color: var(--wine);
+  }
+
+  .portfolio-header h1 {
+    font-family: var(--editorial-font);
+    font-size: clamp(44px, 5vw, 82px);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.035em;
+    margin: 20px 0 14px;
+  }
+
+  .intro {
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 62ch;
+    margin-bottom: 32px;
+  }
+
+  .practice-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .practice-tile {
+    min-width: 0;
+    min-height: 190px;
+    aspect-ratio: 1;
+    border: 1px solid var(--rule);
+    background: var(--tile);
+    padding: clamp(14px, 1.8vw, 26px);
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    transition:
+      background 0.4s ease,
+      color 0.4s ease,
+      transform 0.4s ease;
+    animation: tile-arrival 0.7s ease both;
+    animation-delay: calc(var(--order) * 70ms);
+  }
+
+  .practice-tile:first-child,
+  .practice-tile:last-child {
+    background: var(--wine);
+    color: var(--paper);
+  }
+
+  .practice-tile:hover,
+  .practice-tile:focus-visible {
+    background: var(--wine);
+    color: var(--paper);
+    transform: translateY(-4px);
+  }
+
+  .practice-tile:first-child:hover,
+  .practice-tile:last-child:hover {
+    background: var(--ink);
+  }
+
+  .tile-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+  }
+
+  .tile-arrow {
+    font-size: 22px;
+    transition: transform 0.4s ease;
+  }
+
+  .practice-tile:hover .tile-arrow {
+    transform: translate(3px, -3px);
+  }
+
+  .tile-content h2 {
+    font-family: var(--editorial-font);
+    font-size: clamp(20px, 2.2vw, 32px);
+    font-weight: 500;
+    line-height: 1.05;
+    overflow-wrap: anywhere;
+    margin: 12px 0 0;
+  }
+
+  .tile-reveal {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition:
+      grid-template-rows 0.4s ease,
+      opacity 0.4s ease;
+  }
+
+  .tile-reveal p {
+    overflow: hidden;
+    min-height: 0;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .practice-tile:hover .tile-reveal,
+  .practice-tile:focus-visible .tile-reveal {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    margin-top: 12px;
+  }
+
+  .stories-section,
+  .practice-details,
+  .profile-section {
+    margin-top: 64px;
+    padding-top: 30px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .section-heading h2,
+  .profile-section h2 {
+    font-family: var(--editorial-font);
+    font-size: clamp(32px, 4vw, 50px);
+    font-weight: 500;
+    margin: 14px 0 26px;
+  }
+
+  .stories-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 12px;
+  }
+
+  .featured-story {
+    grid-row: span 2;
+    display: flex;
+    flex-direction: column;
+    background: var(--wine);
+    color: var(--paper);
+    padding: 30px;
+  }
+
+  .featured-story h3 {
+    font-family: var(--editorial-font);
+    font-size: clamp(32px, 4vw, 56px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin: 25px 0 16px;
+  }
+
+  .featured-story p {
+    line-height: 1.6;
+  }
+
+  .story-status {
+    display: block;
+    margin-top: auto;
+    padding-top: 24px;
+    font-size: 11px;
+    opacity: 0.8;
+  }
+
+  .secondary-story {
+    border: 1px solid var(--rule);
+    background: var(--tile);
+    padding: 22px;
+  }
+
+  .secondary-story h3 {
+    font-family: var(--editorial-font);
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.1;
+    margin: 16px 0 10px;
+  }
+
+  .secondary-story p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .practice-detail {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 24px;
+  }
+
+  .detail-number {
+    font-size: 13px;
+    color: var(--wine);
+  }
+
+  .practice-detail h3 {
+    font-family: var(--editorial-font);
+    font-size: 30px;
+    font-weight: 500;
+    margin: 0 0 10px;
+  }
+
+  .practice-detail p,
+  .profile-section p {
+    line-height: 1.7;
+    max-width: 65ch;
+  }
+
+  .portfolio-footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--rule);
+    margin-top: 60px;
+    padding-top: 24px;
+    font-size: 12px;
+  }
+
+  .portfolio-shell :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -5px;
+  }
+
+  @keyframes tile-arrival {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 1200px) {
+    .portfolio-shell {
+      grid-template-columns: 220px minmax(0, 1fr);
+    }
+
+    .practice-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 760px) {
+    .portfolio-shell {
+      grid-template-columns: 1fr;
+    }
+
+    .identity-sidebar {
+      position: relative;
+      height: auto;
+      padding: 28px 24px;
+    }
+
+    .identity-name {
+      font-size: 40px;
+      margin-top: 20px;
+    }
+
+    .portfolio-navigation {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 24px;
+      padding-top: 20px;
+    }
+
+    .sidebar-footer {
+      display: none;
+    }
+
+    .portfolio-main {
+      padding: 32px 18px;
+    }
+
+    .stories-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .featured-story {
+      grid-row: auto;
+    }
+  }
+
+  @media (max-width: 400px) {
+    .practice-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .practice-tile {
+      aspect-ratio: auto;
+    }
+  }
+
+  @media (hover: none) {
+    .tile-reveal {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      margin-top: 12px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .portfolio-shell * {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+</style>
