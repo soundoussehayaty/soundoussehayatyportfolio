@@ -266,5 +266,103 @@ projects:
       with international teams in Germany, France and India.
     url: https://jolly-designs.com/fr
     featured: false
-timeline: []
+timeline:
+  - date: November 2026 – Present
+    title: EPIS Think Tank - Foreign Affairs & Policy Journalism
+    description: >-
+      Contributing to the Foreign Affairs and Security Policy division of EPIS
+      Think Tank through research-led reporting and editorial analysis of United
+      States politics, legislative developments, international affairs and
+      economic policy.
+
+
+      My work involves monitoring political developments, examining primary
+      institutional and legislative sources, verifying information and
+      translating complex policy developments into accessible journalistic
+      publications.
+    url: https://epis-thinktank.com/fellow/sndsht24-cc6769
+  - date: June – December 2026
+    title: >-
+      Börsen-Zeitung - Financial Journalism, Editorial Research & Newsroom
+      Production
+    description: >-
+      Worked within the editorial department of Börsen-Zeitung, part of WM
+      Gruppe, contributing to financial journalism, news reporting, editorial
+      research and digital publication.
+
+
+      My responsibilities included writing and editing articles based on news
+      agency dispatches, developing headlines and teasers, and producing
+      recurring editorial formats, including Börsen-Zeitung Update, Inside
+      Börsenplatz, Erstnotiz and international Wall Street coverage.
+
+
+      Alongside daily newsroom responsibilities, I initiated research-led
+      interview projects, developed executive interview briefings and conducted
+      corporate and financial-market investigations.
+
+
+      Additional assignments included audience analysis, recurring editorial
+      performance reporting and the development of a Python-assisted analytics
+      workflow.
+    url: https://www.boersen-zeitung.de/
+  - date: October 2025 – Ongoing
+    title: IKC Immobilien - Bilingual Editorial & Corporate Publishing
+    description: >-
+      Developed and edited English- and German-language editorial content for
+      the real estate sector, including property listings, website publications,
+      corporate announcements and exposé materials.
+
+
+      The work involved adapting technical and commercial information for
+      different readerships, maintaining editorial consistency and supporting
+      the company's external digital communications.
+    url: https://immo-kc.de/
+  - date: August 2025 – May 2026
+    title: Jolly Designs - French-Language Editorial & International Content
+    description: >-
+      Responsible for developing, editing and localising French-language
+      editorial content across newsletters, website publications, product
+      descriptions and customer-facing communication channels.
+
+
+      The role combined original writing, multilingual content adaptation,
+      cultural localisation and educational product storytelling, alongside
+      coordination with international teams in Germany, France and India.
+    url: https://jolly-designs.com/fr
+  - date: June – December 2025
+    title: >-
+      BCC Business Communications Consulting - Corporate Editorial & Public
+      Relations
+    description: >-
+      Contributed to corporate editorial projects and client publications within
+      a strategic communications consultancy.
+
+
+      Responsibilities included editorial research, article and newsletter
+      writing, press materials, website content, campaign messaging and the
+      adaptation of information for different institutional and public
+      audiences.
+
+
+      The role combined editorial development with media research, business
+      intelligence and client-specific communications across professional and
+      commercial sectors.
+  - date: "2025"
+    title: >-
+      Online Journalism & Editorial Practice - Training with Katrin Kimpel,
+      Hessenschau
+    description: >-
+      Specialised professional training in online journalism and editorial
+      writing, facilitated by journalist Katrin Kimpel of Hessenschau.
+
+
+      The training addressed journalistic genres, headline and teaser
+      development, digital article structures, multimedia integration, editorial
+      standards and contemporary online newsroom workflows.
+
+
+      Practical exercises focused on adapting journalistic content to digital
+      publishing environments and developing concise, audience-oriented
+      editorial writing.
 ---
