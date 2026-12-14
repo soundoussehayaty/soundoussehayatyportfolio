@@ -9,7 +9,16 @@ capabilities:
   - Political Risk
   - Qualitative Research
   - Public Affairs
-projects: []
+projects:
+  - title: Towards a New US AI Governance Framework
+    category: Policy Analysis
+    summary: >-
+      Analysis of proposed federal AI oversight, corporate liability, frontier
+      AI restrictions, national security considerations and the institutional
+      design of AI regulation.
+    year: "2026"
+    url: https://epis-thinktank.com/publications/the-future-of-us-ai-governance-under-a-democratic-congress
+    featured: false
 timeline: []
 ---
 ## Areas of interest
