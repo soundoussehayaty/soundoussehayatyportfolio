@@ -92,6 +92,41 @@ projects:
     status: Briefing completed - Not presented
     year: "2026"
     featured: false
+  - title: European External Action Service and NDICI–Global Europe
+    category: Institutional Analysis - Discussant Briefing
+    summary: >-
+      an academic discussant briefing for the Young Journal of European Affairs
+      Student Conference 2026, examining Nis Hansen's research on the
+      institutional autonomy of the European External Action Service in the
+      programming of NDICI–Global Europe.
+    cover: /soundoussehayatyportfolio/fabian-kleiser-PvjMWiOOCkw-unsplash.jpg
+    status: "Completed and Presented "
+    year: "2026"
+    featured: false
+  - title: Political Scenario Development
+    category: Geopolitical Research and Crisis Scenario Development
+    summary: >-
+      Research-based political scenario development and crisis writing for an
+      international diplomatic simulation, combining international affairs
+      research with dynamic institutional and political decision-making.
+    cover: /soundoussehayatyportfolio/eric-prouzet-CQeqUxPbdJE-unsplash.jpg
+    description: >-
+      Research-based political scenario development and crisis writing for an
+      international diplomatic simulation, combining international affairs
+      research with dynamic institutional and political decision-making.
+    status: Preparatory contributions
+    url: https://mainmun.de/
+    featured: false
+  - title: Sustainable Urban Development and Multilateral Climate Governance
+    category: Multilateral Diplomacy
+    summary: >-
+      Participated in the UN-Habitat committee of the DLMUN Climate Summit VI in
+      September 2026, representing the assigned national position of Cuba within
+      a multilateral diplomatic simulation.
+    cover: /soundoussehayatyportfolio/eva-blue-ppuYl-1noKc-unsplash.jpg
+    status: "Completed "
+    year: "2026"
+    featured: false
 timeline: []
 ---
 ## Areas of interest
