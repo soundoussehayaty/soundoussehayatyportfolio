@@ -16,6 +16,7 @@ projects:
       Analysis of proposed federal AI oversight, corporate liability, frontier
       AI restrictions, national security considerations and the institutional
       design of AI regulation.
+    cover: /soundoussehayatyportfolio/Aerial_view,_United_States_Capitol_building,_Washington,_D.C_LCCN2010630477.jpg
     status: Published
     year: "2026"
     url: https://epis-thinktank.com/publications/the-future-of-us-ai-governance-under-a-democratic-congress
@@ -26,6 +27,7 @@ projects:
       Examination of US–Israeli defence-industrial integration, congressional
       oversight, lobbying, civil-society opposition and the changing
       institutional structure of bilateral security cooperation.
+    cover: /soundoussehayatyportfolio/Screenshot 2026-12-14 at 17.49.49.png
     status: Published
     year: "2026"
     url: https://epis-thinktank.com/publications/us-israeli-defence-integration-proposals-cut-from-1-15-trillion-defence-bill-drafts
@@ -35,9 +37,60 @@ projects:
     summary: >-
       Analysis of US trade policy, tariff-related legal developments and their
       implications for businesses and public administration.
+    cover: /soundoussehayatyportfolio/ali-mkumbwa-Annl9CjEaEs-unsplash.jpg
     status: Published
     year: "2026"
     url: https://epis-thinktank.com/publications/us-tariff-dispute-continues-as-importers-seek-31-billion-in-refunds
+    featured: false
+  - title: Accenture and the changing economics of AI in European IT services
+    category: Research & evidence dossier
+    summary: >-
+      Investigation into AI-driven productivity, pricing pressures, corporate
+      strategy and the changing economics of technology consulting and
+      professional services.
+    cover: /soundoussehayatyportfolio/dicson-0xO50cIbVUc-unsplash.jpg
+    description: >-
+      A 20-page research and evidence dossier developed during my editorial work
+      at Börsen-Zeitung, examining the implications of artificial intelligence
+      for Accenture and the European technology services industry.
+
+
+      The investigation combined corporate financial disclosures, earnings
+      reports, market data, industry research and financial reporting to examine
+      changing pricing structures, acquisition strategies, productivity gains,
+      client expenditure and the sustainability of existing consulting business
+      models.
+
+
+      Particular attention was given to distinguishing demonstrated financial
+      performance from management expectations and broader claims about
+      AI-driven growth. The research also informed the development of interview
+      questions directed towards Accenture’s EMEA commercial leadership.
+
+
+      The research dossier was completed. The intended article was not
+      subsequently written or published following the conclusion of my
+      employment.
+    status: Research completed - Unpublished
+    year: "2026"
+    featured: false
+  - title: "Mini Nato Project: Luxembourg - Security Policy"
+    category: Country Briefing
+    summary: >-
+      Country research and diplomatic preparation examining Luxembourg's
+      political, economic and security context within the transatlantic
+      alliance.
+    cover: /soundoussehayatyportfolio/Screenshot 2026-12-14 at 17.52.25.png
+    description: >-
+      Prepared a structured country research dossier in advance of the Mini
+      Model NATO conference in November 2026, where I represented Luxembourg.
+      The briefing organised country-level information and policy research
+      within the framework provided by the conference organisers, drawing on
+      official sources to support informed participation in a multilateral
+      security simulation. The document was developed as independent preparatory
+      research rather than an official NATO publication.
+    status: Briefing completed - Not presented
+    year: "2026"
     featured: false
 timeline: []
 ---
