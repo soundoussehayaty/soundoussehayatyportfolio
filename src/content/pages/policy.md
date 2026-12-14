@@ -21,7 +21,7 @@ projects:
     url: https://epis-thinktank.com/publications/the-future-of-us-ai-governance-under-a-democratic-congress
     featured: false
   - title: US–Israel Defence Cooperation and the National Defense Authorization Act
-    category: Published
+    category: Policy News
     summary: >-
       Examination of US–Israeli defence-industrial integration, congressional
       oversight, lobbying, civil-society opposition and the changing
@@ -29,6 +29,15 @@ projects:
     status: Published
     year: "2026"
     url: https://epis-thinktank.com/publications/us-israeli-defence-integration-proposals-cut-from-1-15-trillion-defence-bill-drafts
+    featured: false
+  - title: US Tariff Policy and the Question of Refunds
+    category: Policy News
+    summary: >-
+      Analysis of US trade policy, tariff-related legal developments and their
+      implications for businesses and public administration.
+    status: Published
+    year: "2026"
+    url: https://epis-thinktank.com/publications/us-tariff-dispute-continues-as-importers-seek-31-billion-in-refunds
     featured: false
 timeline: []
 ---
