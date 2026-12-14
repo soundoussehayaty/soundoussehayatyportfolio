@@ -1,198 +1,94 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PortfolioFooter from '../components/PortfolioFooter.astro';
+import EditorialHero from '../components/EditorialHero.astro';
+import homeData from '../data/homepage.json';
+import { sitePath } from '../components/sitePath';
 
-const categories = [
-  {
-    id: 'policy',
-    slug: 'policy',
-    title: 'Policy & Public Affairs',
-    description: 'Policy research, political analysis and institutional affairs.',
-    detail: 'Public policy, political risk, institutional analysis and evidence-led policy research.',
-  },
-  {
-    id: 'journalism',
-    slug: 'journalism',
-    title: 'Journalism & Editorial',
-    description: 'Reporting, investigations and independent writing.',
-    detail: 'Editorial work, political commentary, investigative research and long-form publications.',
-  },
-  {
-    id: 'communications',
-    slug: 'communications',
-    title: 'Public Relations & Communications',
-    description: 'Communication strategy, media relations and public engagement.',
-    detail: 'Strategic communications, public relations, marketing and stakeholder engagement.',
-  },
-  {
-    id: 'research',
-    slug: 'research',
-    title: 'Academic Research',
-    description: 'Empirical research, methodology and scholarly writing.',
-    detail: 'Independent research, qualitative and quantitative methods, working papers and academic publications.',
-  },
-  {
-    id: 'events',
-    slug: 'events',
-    title: 'Event Management',
-    description: 'Conferences, coordination and international engagements.',
-    detail: 'Event coordination, conference participation, moderation and professional engagements.',
-  },
-  {
-    id: 'digital',
-    slug: 'digital',
-    title: 'Digital Projects',
-    description: 'Digital strategy, website coordination and creative initiatives.',
-    detail: 'Website coordination, digital communication and interdisciplinary technology projects.',
-  },
-  {
-    id: 'consulting',
-    slug: 'consulting',
-    title: 'Consulting & Strategy',
-    description: 'Strategic analysis, market research and organisational development.',
-    detail: 'Research-led strategic analysis, market intelligence and organisational research.',
-  },
-  {
-    id: 'workshops',
-    slug: 'workshops',
-    title: 'Workshop Facilitation',
-    description: 'Interactive learning, moderation and knowledge exchange.',
-    detail: 'Workshop development, discussion facilitation and collaborative learning.',
-  },
+interface Portrait { image: string; imageAlt?: string; background?: string }
+interface Story { label?: string; title: string; emphasis?: string; summary?: string; status?: string; image?: string; imageAlt?: string; url?: string }
+const home = homeData;
+const categories = home.practice.categories;
+const stories = (home.stories.items ?? []) as Story[];
+const portraits = (home.hero.portraits ?? []) as Portrait[];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const profileUrl = `${base}/profile/`;
+const name = `${home.hero.firstName} ${home.hero.lastName}`;
+const showStories = home.stories.enabled && stories.length > 0;
+const links = [
+  { title: 'Home', href: '#home' },
+  { title: home.practice.title, href: '#practice' },
+  ...(showStories ? [{ title: 'The Ongoing Portfolio', href: '#stories' }] : []),
+  ...(home.about.enabled ? [{ title: 'About Me', href: '#profile' }] : []),
+  { title: 'Profile', href: profileUrl },
 ];
 ---
 
-<BaseLayout>
+<BaseLayout title={name} description={home.practice.intro}>
   <div class="portfolio-shell" id="home">
     <aside class="identity-sidebar">
       <div>
-        <p class="sidebar-label">Independent Practice</p>
-
-        <a class="identity-name" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/profile/`}>
-          Soundousse
-          <br />
-          Hayaty
+        <p class="sidebar-label">{home.sidebar.label}</p>
+        <a class:list={['identity-name', {'identity-name-compact': home.hero.enabled}]} href={profileUrl}>
+          {home.hero.firstName}<br />{home.hero.lastName}
         </a>
-
-        <a class="profile-link" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/profile/`}>
-          Profile & Curriculum Vitae ↗
-        </a>
-
+        <a class="profile-link" href={profileUrl}>{home.sidebar.profileLink} ↗</a>
         <nav class="portfolio-navigation" aria-label="Main navigation">
-          <a href="#home">01 — Home</a>
-          <a href="#practice">02 — Areas of Practice</a>
-          <a href="#stories">03 — The Ongoing Portfolio</a>
-          <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/profile/`}>04 — Profile</a>
+          {links.map((link, index) => <a href={link.href}>{String(index + 1).padStart(2, '0')} — {link.title}</a>)}
         </nav>
-
-      <div class="sidebar-footer">
-        <p>Frankfurt am Main</p>
-        <p>Research · Ideas · Practice</p>
       </div>
+      <div class="sidebar-footer"><p>{home.sidebar.location}</p><p>{home.sidebar.tagline}</p></div>
     </aside>
 
     <main class="portfolio-main">
+      {home.hero.enabled && <EditorialHero {...home.hero} portraits={portraits} />}
       <header class="portfolio-header" id="practice">
-        <p class="eyebrow">Research · Professional Practice</p>
-        <h1>Areas of Practice</h1>
-        <p class="intro">
-          An interdisciplinary portfolio of research, writing, strategic
-          communication and professional practice.
-        </p>
+        <p class="eyebrow">{home.practice.eyebrow}</p>
+        {home.hero.enabled ? <h2>{home.practice.title}</h2> : <h1>{home.practice.title}</h1>}
+        <p class="intro">{home.practice.intro}</p>
       </header>
-
       <section class="practice-grid" aria-label="Professional categories">
-        {
-          categories.map((category, index) => (
-            <a
-              class="practice-tile"
-              href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/pages/${category.slug}/`}
-              style={`--order: ${index}`}
-            >
-              <div class="tile-top">
-                <span>{String(index + 1).padStart(2, '0')}</span>
-                <span class="tile-arrow" aria-hidden="true">↗</span>
-              </div>
-
-              <div class="tile-content">
-                <h2>{category.title}</h2>
-                <div class="tile-reveal">
-                  <p>{category.description}</p>
-                </div>
-              </div>
-            </a>
-          ))
-        }
+        {categories.map((category, index) => (
+          <a class="practice-tile" href={`${base}/pages/${category.slug}/`} style={`--order: ${index}`}>
+            <div class="tile-top"><span>{String(index + 1).padStart(2, '0')}</span><span class="tile-arrow" aria-hidden="true">↗</span></div>
+            <div class="tile-content"><h3>{category.title}</h3><div class="tile-reveal"><p>{category.description}</p></div></div>
+          </a>
+        ))}
       </section>
 
-      <section class="stories-section" id="stories">
-        <div class="section-heading">
-          <p class="eyebrow">Recent Developments</p>
-          <h2>Latest Stories</h2>
-        </div>
-
-        <div class="stories-grid">
-          <article class="featured-story">
-            <p class="story-label">Featured / Political Economy</p>
-            <h3>The Political Economy of <em>Exit Liquidity</em></h3>
-            <p>
-              Financial inclusion and the redistribution of
-              institutional risk.
-            </p>
-            <span class="story-status">
-              December 2026 · Under editorial review
-            </span>
-          </article>
-
-          <article class="secondary-story">
-            <p class="eyebrow">Ongoing Research</p>
-            <h3>The Right to Reverse Automation</h3>
-            <p>Institutional dependency and public digital infrastructure.</p>
-          </article>
-
-          <article class="secondary-story">
-            <p class="eyebrow">Professional News</p>
-            <h3>EPIS Thinktank Fellowship</h3>
-            <p>Foreign affairs and security policy.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="practice-details">
-        <div class="section-heading">
-          <p class="eyebrow">Professional Portfolio</p>
-          <h2>Explore My Work</h2>
-        </div>
-
-        {
-          categories.map((category, index) => (
-            <article
-              class="practice-detail"
-              id={`practice-${category.id}`}
-            >
-              <span class="detail-number">
-                {String(index + 1).padStart(2, '0')}
-              </span>
-              <div>
-                <h3>{category.title}</h3>
-                <p>{category.detail}</p>
-              </div>
+      {showStories && <section class="stories-section" id="stories">
+        <div class="section-heading"><p class="eyebrow">{home.stories.eyebrow}</p><h2>{home.stories.title}</h2></div>
+        <div class:list={['stories-grid', {'stories-single': stories.length === 1, 'stories-pair': stories.length === 2}]}>
+          {stories.map((story, index) => (
+            <article class={index === 0 ? 'featured-story' : 'secondary-story'}>
+              {story.image && sitePath(story.image) && <img class="story-cover" src={sitePath(story.image)} alt={story.imageAlt || ''} loading="lazy" decoding="async" />}
+              {story.label && <p class={index === 0 ? 'story-label' : 'eyebrow'}>{story.label}</p>}
+              <h3>{story.title}{story.emphasis && <> <em>{story.emphasis}</em></>}</h3>
+              {story.summary && <p>{story.summary}</p>}
+              {story.status && <span class="story-status">{story.status}</span>}
+              {story.url && sitePath(story.url) && <a class="story-link" href={sitePath(story.url)}>Explore story ↗</a>}
             </article>
-          ))
-        }
-      </section>
+          ))}
+        </div>
+      </section>}
 
-      <section class="profile-section" id="profile">
-        <p class="eyebrow">Personal Profile</p>
-        <h2>Soundousse Hayaty</h2>
-        <p>
-          Political Science student and interdisciplinary researcher
-          based in Frankfurt am Main, with interests in political
-          economy, public policy and institutional power.
-        </p>
-      </section>
+      {home.details.enabled && <section class="practice-details">
+        <div class="section-heading"><p class="eyebrow">{home.details.eyebrow}</p><h2>{home.details.title}</h2></div>
+        {categories.map((category, index) => (
+          <article class="practice-detail" id={`practice-${category.id}`}>
+            <span class="detail-number">{String(index + 1).padStart(2, '0')}</span>
+            <div><h3>{category.title}</h3><p>{category.detail}</p></div>
+          </article>
+        ))}
+      </section>}
 
-<PortfolioFooter />
+      {home.about.enabled && <section class:list={['profile-section', {'profile-with-photo': Boolean(sitePath(home.about.image))}]} id="profile">
+        <div class="personal-copy"><p class="eyebrow">{home.about.eyebrow}</p><h2>{home.about.title}</h2><p class="personal-intro">{home.about.intro}</p>
+          {home.about.linkLabel && sitePath(home.about.link) && <a class="personal-link" href={sitePath(home.about.link)}>{home.about.linkLabel} ↗</a>}
+        </div>
+        {sitePath(home.about.image) && <figure class="personal-photo"><img src={sitePath(home.about.image)} alt={home.about.imageAlt || ''} loading="lazy" decoding="async" /></figure>}
+      </section>}
+      <PortfolioFooter />
     </main>
   </div>
 </BaseLayout>
@@ -288,7 +184,8 @@ const categories = [
     color: var(--wine);
   }
 
-  .portfolio-header h1 {
+  .portfolio-header h1,
+  .portfolio-header h2 {
     font-family: var(--editorial-font);
     font-size: clamp(44px, 5vw, 82px);
     font-weight: 500;
@@ -364,7 +261,7 @@ const categories = [
     transform: translate(3px, -3px);
   }
 
-  .tile-content h2 {
+  .tile-content h3 {
     font-family: var(--editorial-font);
     font-size: clamp(20px, 2.2vw, 32px);
     font-weight: 500;
@@ -595,5 +492,20 @@ const categories = [
       transition: none !important;
       scroll-behavior: auto !important;
     }
+  }
+  .identity-name-compact { font-size: 30px; }
+  .identity-sidebar { overflow-y: auto; }
+  .stories-single { grid-template-columns: 1fr; }
+  .stories-single .featured-story, .stories-pair .featured-story { grid-row: auto; }
+  .story-cover { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 20px; }
+  .story-link, .personal-link { display: inline-block; align-self: flex-start; margin-top: 16px; text-underline-offset: 4px; font-size: 13px; }
+  .personal-intro { white-space: pre-line; }
+  .profile-with-photo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .7fr); gap: clamp(20px, 4vw, 56px); align-items: center; }
+  .personal-photo { margin: 0; background: #e8dadb; align-self: end; }
+  .personal-photo img { display: block; width: 100%; max-height: 480px; object-fit: contain; object-position: center bottom; }
+  @media (max-width: 760px) {
+    .identity-name-compact { font-size: 28px; }
+    .profile-with-photo { grid-template-columns: 1fr; }
+    .personal-photo { max-width: 320px; }
   }
 </style>
