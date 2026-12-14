@@ -1,0 +1,172 @@
+media:
+  input: public
+  output: /soundoussehayatyportfolio
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: posts
+    label: Publications
+    type: collection
+    path: src/content/posts
+    filename: '{primary}.md'
+    view:
+      fields: [title, date, author, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Article title
+        type: string
+        required: true
+
+      - name: bigTitle
+        label: Short display title
+        type: string
+        required: true
+
+      - name: headline
+        label: Editorial headline
+        type: string
+        required: true
+
+      - name: emphasis
+        label: Emphasised word
+        type: string
+
+      - name: excerpt
+        label: Subtitle or summary
+        type: text
+        required: true
+
+      - name: author
+        label: Author
+        type: string
+        required: true
+        default: Soundousse Hayaty
+
+      - name: date
+        label: Publication date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+
+      - name: readTime
+        label: Estimated reading time
+        type: string
+        default: 5 Min Read
+
+      - name: cover
+        label: Cover image URL
+        type: string
+        required: true
+        description: Enter a complete image URL.
+
+      - name: tags
+        label: Topics and keywords
+        type: string
+        list: true
+        default: []
+
+      - name: featured
+        label: Featured publication
+        type: boolean
+        default: false
+
+      - name: draft
+        label: Draft
+        type: boolean
+        default: false
+
+      - name: pageNumber
+        label: Editorial issue number
+        type: string
+
+      - name: body
+        label: Article content
+        type: rich-text
+
+  - name: featured
+    label: Featured Content
+    type: collection
+    path: src/content/featured
+    filename: '{primary}.md'
+    view:
+      fields: [title, date, order]
+      primary: title
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+
+      - name: subtitle
+        label: Description
+        type: text
+        required: true
+
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+
+      - name: order
+        label: Display order
+        type: number
+        required: true
+
+      - name: body
+        label: Additional information
+        type: rich-text
+
+  - name: work
+    label: Professional Projects
+    type: collection
+    path: src/content/work
+    filename: '{primary}.md'
+    view:
+      fields: [title, year, order]
+      primary: title
+    fields:
+      - name: title
+        label: Project title
+        type: string
+        required: true
+
+      - name: year
+        label: Year or period
+        type: string
+        required: true
+
+      - name: summary
+        label: Project summary
+        type: text
+        required: true
+
+      - name: cover
+        label: Project image URL
+        type: string
+        required: true
+        description: Enter a complete image URL.
+
+      - name: url
+        label: External project link
+        type: string
+
+      - name: order
+        label: Display order
+        type: number
+        default: 0
+
+      - name: body
+        label: Project description
+        type: rich-text
+      
