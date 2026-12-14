@@ -68,23 +68,22 @@ const categories = [
       <div>
         <p class="sidebar-label">Independent Practice</p>
 
-        <a class="identity-name" href="#profile">
+        <a class="identity-name" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/profile/`}>
           Soundousse
           <br />
           Hayaty
         </a>
 
-        <a class="profile-link" href="#profile">
+        <a class="profile-link" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/profile/`}>
           Profile & Curriculum Vitae ↗
         </a>
 
         <nav class="portfolio-navigation" aria-label="Main navigation">
           <a href="#home">01 — Home</a>
           <a href="#practice">02 — Areas of Practice</a>
-          <a href="#stories">03 — Latest Stories</a>
-          <a href="#profile">04 — Profile</a>
+          <a href="#stories">03 — The Ongoing Portfolio</a>
+          <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/profile/`}>04 — Profile</a>
         </nav>
-      </div>
 
       <div class="sidebar-footer">
         <p>Frankfurt am Main</p>
