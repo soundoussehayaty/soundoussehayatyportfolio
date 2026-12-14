@@ -100,5 +100,58 @@ projects:
       preparing financial and economic news for publication at 06:26.
     cover: /soundoussehayatyportfolio/pexels-spainbuddy-40684905.jpg
     featured: false
+  - title: Die Welle Newsletter
+    category: Newsletter & Urban Editorial Content
+    summary: >-
+      German-language newsletter writing and digital editorial production
+      covering Frankfurt's cultural life, urban developments, community
+      initiatives and local events.
+    cover: /soundoussehayatyportfolio/lichter-in-frankfurter-bueros.jpeg
+    description: >-
+      During my work at BCC Business Communications Consulting, I contributed to
+      the editorial and digital communications of Die Welle Frankfurt, authoring
+      its fortnightly German-language newsletter and producing content for its
+      website, blog and digital channels.
+
+
+      The editorial work involved researching cultural and community
+      developments, writing short-form articles, curating local events and
+      translating institutional information into accessible content for tenants,
+      members and the wider community.
+
+
+      My responsibilities also encompassed newsletter composition, editorial
+      planning and audience-oriented content development, alongside supporting
+      the communications surrounding community events and initiatives.
+    url: https://die-welle.de/
+    featured: false
+  - title: Die Welle Frankfurt - Editorial Writing & Digital Publishing
+    category: Urban Journalism & Corporate Editorial Content
+    summary: >-
+      German-language editorial writing across internal and external digital
+      publications, website articles and fortnightly newsletters, covering
+      Frankfurt's cultural life, urban developments, business community and
+      local events.
+    cover: /soundoussehayatyportfolio/65e18f64980afd71f0ffa606_architekturfotografie-frankfurt-die-welle-02.webp
+    description: >-
+      As part of my work at BCC Business Communications Consulting, I
+      contributed to the internal and external editorial publications of Die
+      Welle Frankfurt, developing original German-language content for its
+      website, internal communication channels and fortnightly newsletter.
+
+
+      My responsibilities included independent topic research, article writing,
+      editorial planning, event coverage and the preparation of content tailored
+      to different readerships. Internal publications addressed the needs and
+      interests of tenants and the Die Welle community, while external website
+      content communicated cultural activities, urban developments,
+      institutional initiatives and community engagement to a broader public
+      audience.
+
+
+      The work combined local journalism, corporate publishing and
+      audience-oriented editorial communication, alongside newsletter
+      composition, digital publication and readership engagement analysis.
+    featured: false
 timeline: []
 ---
