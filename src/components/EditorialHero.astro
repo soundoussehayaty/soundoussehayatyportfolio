@@ -1,0 +1,126 @@
+---
+import { sitePath } from './sitePath';
+
+interface Portrait {
+  image: string;
+  imageAlt?: string;
+  background?: string;
+}
+interface Props {
+  enabled?: boolean;
+  eyebrow?: string;
+  firstName: string;
+  lastName: string;
+  subtitle?: string;
+  intro?: string;
+  animate?: boolean;
+  portraits?: Portrait[];
+}
+const { eyebrow, firstName, lastName, subtitle, intro, animate = true, portraits = [] } = Astro.props;
+const colours: Record<string, string> = {
+  paper: '#e8ded3', rose: '#dfc7cb', olive: '#d8d8c3', wine: '#50202c',
+};
+const images = portraits.filter((p) => Boolean(sitePath(p.image))).slice(0, 3);
+const animated = animate && images.length > 1;
+---
+
+<section class:list={['editorial-hero', { 'has-portrait': images.length > 0 }]}
+  data-editorial-hero data-animate={String(animated)} aria-label="Introduction">
+  <div class="hero-panel">
+    {images.length > 0 && <div class="hero-visual">
+      {images.map((image, index) => (
+        <div class="portrait-layer" data-portrait={index} style={`--backdrop:${colours[image.background ?? 'paper'] ?? colours.paper}`} aria-hidden={index !== 0 ? 'true' : undefined}>
+          <div class="portrait-backdrop" aria-hidden="true"></div>
+          <img src={sitePath(image.image)} alt={image.imageAlt || `Portrait of ${firstName} ${lastName}`} loading={index === 0 ? 'eager' : 'lazy'} decoding="async" fetchpriority={index === 0 ? 'high' : 'auto'} />
+        </div>
+      ))}
+    </div>}
+    <div class="hero-copy">
+      {eyebrow && <p class="hero-kicker">{eyebrow}</p>}
+      <h1><span>{firstName}</span><em>{lastName}</em></h1>
+      {subtitle && <p class="hero-subtitle">{subtitle}</p>}
+      {intro && <p class="hero-intro">{intro}</p>}
+      <a class="hero-link" href="#practice">Explore the practice <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .editorial-hero { position: relative; margin-bottom: clamp(40px, 6vw, 82px); }
+  .hero-panel { position: relative; isolation: isolate; display: grid; align-items: center; padding: clamp(24px, 4vw, 62px); background: #e8ded3; min-height: 270px; overflow: hidden; }
+  .hero-copy { position: relative; z-index: 2; min-width: 0; color: var(--wine, #50202c); }
+  .hero-kicker { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 20px; }
+  h1 { font-family: var(--editorial-font, 'Newsreader', Georgia, serif); font-weight: 400; font-size: clamp(44px, 6.7vw, 108px); line-height: .91; letter-spacing: -.055em; margin: 0 0 24px; overflow-wrap: anywhere; }
+  h1 span, h1 em { display: block; }
+  h1 em { font-weight: 400; }
+  .hero-subtitle { font-size: clamp(13px, 1.35vw, 17px); line-height: 1.5; margin: 0; }
+  .hero-intro { max-width: 45ch; font-size: 14px; line-height: 1.65; white-space: pre-line; }
+  .hero-link { display: inline-flex; gap: 14px; align-items: center; margin-top: 22px; padding-bottom: 5px; border-bottom: 1px solid currentColor; text-decoration: none; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+  .hero-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  .has-portrait .hero-panel { min-height: clamp(400px, 62vh, 680px); grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); padding-bottom: 32px; }
+  .has-portrait .hero-copy { grid-column: 1; grid-row: 1; }
+  .has-portrait h1 { font-size: clamp(36px, 5.2vw, 88px); }
+  .hero-visual { position: absolute; z-index: 1; inset: 0 0 0 49%; pointer-events: none; }
+  .portrait-layer { position: absolute; inset: 0; opacity: 0; visibility: hidden; }
+  .portrait-layer:first-child { opacity: 1; visibility: visible; }
+  .portrait-backdrop { position: absolute; inset: 8% 7% 0 9%; background: var(--backdrop); }
+  .portrait-layer img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
+  @media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+    .editorial-hero.motion-ready { min-height: calc(clamp(400px, 62vh, 680px) + 35vh); }
+    .motion-ready .hero-panel { position: sticky; top: 0; }
+    .motion-ready .hero-copy { transform: translate3d(0, var(--name-y, 0px), 0); }
+    .motion-ready .portrait-layer { visibility: visible; transform: translate3d(var(--portrait-x, 0px), var(--portrait-y, 0px), 0); }
+  }
+  @media (max-width: 760px) {
+    .has-portrait .hero-panel { grid-template-columns: 1fr; min-height: 0; gap: 20px; padding: 28px 20px 0; }
+    .has-portrait .hero-copy { grid-row: 1; }
+    .hero-visual { position: relative; inset: auto; grid-row: 2; aspect-ratio: 4 / 4.5; width: 100%; max-height: 490px; }
+    .portrait-backdrop { inset: 8% 7% 0; }
+    .has-portrait h1 { font-size: clamp(40px, 11vw, 72px); }
+  }
+</style>
+
+<script>
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const desktop = window.matchMedia('(min-width: 761px)');
+  const heroes = Array.from(document.querySelectorAll<HTMLElement>('[data-editorial-hero]'));
+  let frame = 0;
+  function update() {
+    frame = 0;
+    for (const hero of heroes) {
+      const layers = Array.from(hero.querySelectorAll<HTMLElement>('[data-portrait]'));
+      const panel = hero.querySelector<HTMLElement>('.hero-panel');
+      const enabled = hero.dataset.animate === 'true' && !reduced.matches && desktop.matches && layers.length > 1 && !!panel;
+      hero.classList.toggle('motion-ready', enabled);
+      if (!enabled || !panel) {
+        hero.style.removeProperty('--name-y');
+        layers.forEach((layer, i) => {
+          layer.style.removeProperty('opacity');
+          layer.style.removeProperty('--portrait-x');
+          layer.style.removeProperty('--portrait-y');
+          if (i === 0) layer.removeAttribute('aria-hidden'); else layer.setAttribute('aria-hidden', 'true');
+        });
+        continue;
+      }
+      const distance = Math.max(1, hero.offsetHeight - panel.offsetHeight);
+      const progress = Math.max(0, Math.min(1, -hero.getBoundingClientRect().top / distance));
+      const position = progress * (layers.length - 1);
+      const active = Math.round(position);
+      hero.style.setProperty('--name-y', `${-22 * progress}px`);
+      layers.forEach((layer, i) => {
+        const delta = i - position;
+        const opacity = Math.max(0, 1 - Math.abs(delta));
+        layer.style.opacity = String(opacity);
+        layer.style.setProperty('--portrait-x', `${delta * 18}px`);
+        layer.style.setProperty('--portrait-y', `${Math.abs(delta) * 9}px`);
+        if (i === active) layer.removeAttribute('aria-hidden'); else layer.setAttribute('aria-hidden', 'true');
+      });
+    }
+  }
+  function schedule() { if (!frame) frame = requestAnimationFrame(update); }
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule, { passive: true });
+  reduced.addEventListener('change', schedule);
+  desktop.addEventListener('change', schedule);
+  schedule();
+</script>
