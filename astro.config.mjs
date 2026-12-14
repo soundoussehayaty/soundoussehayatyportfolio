@@ -3,7 +3,8 @@ import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://example.com',
+  site: 'https://soundoussehayaty.github.io',
+  base: '/soundoussehayatyportfolio',
   trailingSlash: 'ignore',
   integrations: [mdx(), sitemap()],
 });
