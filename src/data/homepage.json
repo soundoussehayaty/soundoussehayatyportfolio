@@ -1,0 +1,133 @@
+{
+  "hero": {
+    "enabled": true,
+    "eyebrow": "Independent Practice",
+    "firstName": "Soundousse",
+    "lastName": "Hayaty",
+    "subtitle": "Research · Writing · Strategy",
+    "intro": "",
+    "animate": true,
+    "portraits": []
+  },
+  "practice": {
+    "eyebrow": "Research · Professional Practice",
+    "title": "Areas of Practice",
+    "intro": "An interdisciplinary portfolio of research, writing, strategic communication and professional practice.",
+    "categories": [
+      {
+        "id": "policy",
+        "slug": "policy",
+        "title": "Policy & Public Affairs",
+        "description": "Policy research, political analysis and institutional affairs.",
+        "detail": "Public policy, political risk, institutional analysis and evidence-led policy research."
+      },
+      {
+        "id": "journalism",
+        "slug": "journalism",
+        "title": "Journalism & Editorial",
+        "description": "Reporting, investigations and independent writing.",
+        "detail": "Editorial work, political commentary, investigative research and long-form publications."
+      },
+      {
+        "id": "communications",
+        "slug": "communications",
+        "title": "Public Relations & Communications",
+        "description": "Communication strategy, media relations and public engagement.",
+        "detail": "Strategic communications, public relations, marketing and stakeholder engagement."
+      },
+      {
+        "id": "research",
+        "slug": "research",
+        "title": "Academic Research",
+        "description": "Empirical research, methodology and scholarly writing.",
+        "detail": "Independent research, qualitative and quantitative methods, working papers and academic publications."
+      },
+      {
+        "id": "events",
+        "slug": "events",
+        "title": "Event Management",
+        "description": "Conferences, coordination and international engagements.",
+        "detail": "Event coordination, conference participation, moderation and professional engagements."
+      },
+      {
+        "id": "digital",
+        "slug": "digital",
+        "title": "Digital Projects",
+        "description": "Digital strategy, website coordination and creative initiatives.",
+        "detail": "Website coordination, digital communication and interdisciplinary technology projects."
+      },
+      {
+        "id": "consulting",
+        "slug": "consulting",
+        "title": "Consulting & Strategy",
+        "description": "Strategic analysis, market research and organisational development.",
+        "detail": "Research-led strategic analysis, market intelligence and organisational research."
+      },
+      {
+        "id": "workshops",
+        "slug": "workshops",
+        "title": "Workshop Facilitation",
+        "description": "Interactive learning, moderation and knowledge exchange.",
+        "detail": "Workshop development, discussion facilitation and collaborative learning."
+      }
+    ]
+  },
+  "stories": {
+    "enabled": true,
+    "eyebrow": "Recent Developments",
+    "title": "Latest Stories",
+    "items": [
+      {
+        "label": "Featured / Political Economy",
+        "title": "The Political Economy of",
+        "emphasis": "Exit Liquidity",
+        "summary": "Financial inclusion and the redistribution of institutional risk.",
+        "status": "December 2026 · Under editorial review",
+        "image": "",
+        "imageAlt": "",
+        "url": ""
+      },
+      {
+        "label": "Ongoing Research",
+        "title": "The Right to Reverse Automation",
+        "emphasis": "",
+        "summary": "Institutional dependency and public digital infrastructure.",
+        "status": "",
+        "image": "",
+        "imageAlt": "",
+        "url": ""
+      },
+      {
+        "label": "Professional News",
+        "title": "EPIS Thinktank Fellowship",
+        "emphasis": "",
+        "summary": "Foreign affairs and security policy.",
+        "status": "",
+        "image": "",
+        "imageAlt": "",
+        "url": ""
+      }
+    ]
+  },
+  "details": {
+    "enabled": true,
+    "eyebrow": "Professional Portfolio",
+    "title": "Explore My Work"
+  },
+  "about": {
+    "enabled": true,
+    "eyebrow": "A Personal Note",
+    "title": "Beyond the Portfolio",
+    "intro": "Political Science student and interdisciplinary researcher based in Frankfurt am Main, with interests in political economy, public policy and institutional power.",
+    "image": "",
+    "imageAlt": "",
+    "linkLabel": "Profile & Curriculum Vitae",
+    "link": "/profile/"
+  },
+  "sidebar": {
+    "label": "Independent Practice",
+    "profileLink": "Profile & Curriculum Vitae",
+    "location": "Frankfurt am Main",
+    "tagline": "Research · Ideas · Practice"
+  }
+}
