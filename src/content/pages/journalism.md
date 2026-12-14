@@ -8,7 +8,23 @@ description: >-
   by multilingual source analysis and experience in specialist financial and
   institutional communications.
 number: "02"
-capabilities: []
+capabilities:
+  - Editorial Research
+  - Financial Journalism
+  - Policy Journalism
+  - News Agency Reporting
+  - Multilingual Editorial Writing
+  - Long-form Editorial Writing
+  - Executive Interview Development
+  - Fact-Checking
+  - Corporate & Financial Research
+  - Newsletter Production
+  - Corporate Editorial Writing
+  - Content Strategy
+  - Audience Analysis
+  - Editorial Localisation
+  - Editorial Planning
+  - Topic & Story Development
 projects:
   - title: EPIS - Foreign Affairs & Policy Journalism
     category: International Affairs & Policy Reporting
