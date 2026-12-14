@@ -59,6 +59,8 @@ const pages = defineCollection({
           title: z.string(),
           category: z.string().optional(),
           summary: z.string(),
+          cover: z.string().optional(),
+coverAlt: z.string().optional(),
           description: z.string().optional(),
           status: z.string().optional(),
           year: z.string().optional(),
