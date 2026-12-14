@@ -1,0 +1,52 @@
+{
+  "firstName": "Soundousse",
+  "lastName": "Hayaty",
+  "subtitle": "Research, writing and interdisciplinary professional practice.",
+  "biography": "",
+  "portrait": "",
+  "cv": "",
+  "email": "sndsht24@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/soundousse-hayaty/",
+  "sections": [
+    {
+      "id": "experience",
+      "title": "Professional Experience",
+      "entries": []
+    },
+    {
+      "id": "education",
+      "title": "Academic Background",
+      "entries": []
+    },
+    {
+      "id": "research",
+      "title": "Research & Publications",
+      "entries": []
+    },
+    {
+      "id": "affiliations",
+      "title": "Fellowships & Affiliations",
+      "entries": []
+    },
+    {
+      "id": "engagements",
+      "title": "Conferences & Engagements",
+      "entries": []
+    },
+    {
+      "id": "qualifications",
+      "title": "Qualifications & Certifications",
+      "entries": []
+    },
+    {
+      "id": "skills",
+      "title": "Professional & Technical Skills",
+      "entries": []
+    },
+    {
+      "id": "languages",
+      "title": "Languages",
+      "entries": []
+    }
+  ]
+}
