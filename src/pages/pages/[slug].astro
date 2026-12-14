@@ -1,38 +1,660 @@
-const pages = defineCollection({
-  loader: glob({
-    pattern: '*.md',
-    base: './src/content/pages',
-  }),
-  schema: z.object({
-    title: z.string(),
-    description: z.string(),
-    number: z.string().optional(),
-    marginalia: z.string().optional(),
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PortfolioFooter from '../../components/PortfolioFooter.astro';
 
-    capabilities: z.array(z.string()).default([]),
+export async function getStaticPaths() {
+  const pages = await getCollection('pages');
 
-    projects: z.array(
-      z.object({
-        title: z.string(),
-        category: z.string().optional(),
-        summary: z.string(),
-        description: z.string().optional(),
-        status: z.string().optional(),
-        year: z.string().optional(),
-        url: z.string().optional(),
-        featured: z.boolean().default(false),
-      }),
-    ).default([]),
+  return pages.map((page) => ({
+    params: { slug: page.id },
+    props: { page },
+  }));
+}
 
-    timeline: z.array(
-      z.object({
-        date: z.string(),
-        title: z.string(),
-        description: z.string().optional(),
-        url: z.string().optional(),
-      }),
-    ).default([]),
-  }),
-});
+const { page } = Astro.props;
+const { Content } = await render(page);
+const data = page.data;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
-export const collections = { posts, featured, work, pages };
+const sections = [
+  { id: 'overview', label: 'Overview', visible: true },
+  {
+    id: 'selected-work',
+    label: 'Selected work',
+    visible: data.projects.length > 0,
+  },
+  {
+    id: 'capabilities',
+    label: 'Capabilities',
+    visible: data.capabilities.length > 0,
+  },
+  {
+    id: 'timeline',
+    label: 'Timeline',
+    visible: data.timeline.length > 0,
+  },
+].filter((section) => section.visible);
+---
+
+<BaseLayout title={data.title} description={data.description}>
+  <div class="dossier" id="home">
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <nav class="dossier-top" aria-label="Main navigation">
+      <a href={`${base}/`}>← Index</a>
+      <span>Professional Practice {data.number && ` / ${data.number}`}</span>
+    </nav>
+
+    <header class="dossier-heading">
+      <p class="eyebrow">Areas of Practice</p>
+      <h1>{data.title}</h1>
+      <p class="introduction">{data.description}</p>
+    </header>
+
+    <div class="dossier-layout">
+      <aside class="dossier-index">
+        <p class="eyebrow">Contents</p>
+
+        <nav aria-label="Page contents">
+          {
+            sections.map((section, index) => (
+              <a href={`#${section.id}`}>
+                <span>{String(index + 1).padStart(2, '0')}</span>
+                {section.label}
+              </a>
+            ))
+          }
+        </nav>
+      </aside>
+
+      <main class="dossier-main">
+        <section class="dossier-section" id="overview">
+          <h2>Overview</h2>
+          <div class="editorial-rule"></div>
+
+          <div class="editorial-content">
+            <Content />
+          </div>
+
+          {
+            data.marginalia && (
+              <aside class="marginalia">
+                <p class="eyebrow">Editorial note</p>
+                <p>{data.marginalia}</p>
+              </aside>
+            )
+          }
+        </section>
+
+        {
+          data.projects.length > 0 && (
+            <section class="dossier-section" id="selected-work">
+              <p class="eyebrow">The Ongoing Portfolio</p>
+              <h2>Selected Work</h2>
+              <div class="editorial-rule" />
+
+              <div class="project-grid">
+                {data.projects.map((project) => (
+                  <details
+                    class:list={[
+                      'project-card',
+                      { featured: project.featured },
+                    ]}
+                  >
+                    <summary>
+                      <div class="project-meta">
+                        <span>{project.category ?? 'Project'}</span>
+                        <span>{project.year}</span>
+                      </div>
+
+                      <h3>{project.title}</h3>
+                      <p>{project.summary}</p>
+
+                      <div class="project-bottom">
+                        <span>{project.status}</span>
+                        <span class="expand-icon" aria-hidden="true">+</span>
+                      </div>
+                    </summary>
+
+                    <div class="project-description">
+                      {project.description && <p>{project.description}</p>}
+
+                      {project.url && /^https?:\/\//i.test(project.url) && (
+                        <a href={project.url}>Explore project ↗</a>
+                      )}
+                    </div>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )
+        }
+
+        {
+          data.capabilities.length > 0 && (
+            <section class="dossier-section" id="capabilities">
+              <h2>Professional Capabilities</h2>
+              <div class="editorial-rule" />
+
+              <div class="capabilities">
+                {data.capabilities.map((capability, index) => (
+                  <div class="capability">
+                    <span>{String(index + 1).padStart(2, '0')}</span>
+                    <h3>{capability}</h3>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )
+        }
+
+        {
+          data.timeline.length > 0 && (
+            <section class="dossier-section" id="timeline">
+              <p class="eyebrow">Professional Chronicle</p>
+              <h2>Timeline</h2>
+              <div class="editorial-rule" />
+
+              <div class="timeline">
+                {data.timeline.map((entry) => (
+                  <details class="timeline-entry">
+                    <summary>
+                      <div>
+                        <p class="timeline-date">{entry.date}</p>
+                        <h3>{entry.title}</h3>
+                      </div>
+                      <span class="expand-icon" aria-hidden="true">+</span>
+                    </summary>
+
+                    <div class="timeline-description">
+                      {entry.description && <p>{entry.description}</p>}
+
+                      {entry.url && /^https?:\/\//i.test(entry.url) && (
+                        <a href={entry.url}>Further information ↗</a>
+                      )}
+                    </div>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )
+        }
+      </main>
+    </div>
+
+    <PortfolioFooter />
+  </div>
+</BaseLayout>
+
+<style>
+  .dossier {
+    --paper: #f7f2e9;
+    --wine: #50202c;
+    --accent: #80515a;
+    --taupe: #ddcbbd;
+    --ink: #342a26;
+    --rule: #bcad9f;
+    --serif: 'Newsreader', Georgia, serif;
+
+    background: var(--paper);
+    color: var(--ink);
+    max-width: 1440px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: clamp(20px, 5vw, 64px);
+  }
+
+  .reading-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--accent);
+    z-index: 100;
+  }
+
+  .dossier-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 18px;
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .dossier-top a {
+    text-decoration: none;
+  }
+
+  .dossier-heading {
+    padding: clamp(30px, 5vw, 65px) 0;
+    animation: editorial-arrival 0.8s ease both;
+  }
+
+  .eyebrow {
+    color: var(--accent);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+  }
+
+  .dossier-heading h1 {
+    font-family: var(--serif);
+    font-size: clamp(42px, 7vw, 88px);
+    font-weight: 400;
+    line-height: 1.03;
+    letter-spacing: -0.035em;
+    margin: 18px 0;
+  }
+
+  .introduction {
+    font-size: clamp(15px, 2vw, 19px);
+    line-height: 1.7;
+    max-width: 65ch;
+  }
+
+  .dossier-layout {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: clamp(24px, 5vw, 64px);
+    border-top: 1px solid var(--rule);
+    padding-top: 28px;
+  }
+
+  .dossier-index {
+    position: sticky;
+    top: 30px;
+    align-self: start;
+  }
+
+  .dossier-index nav {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .dossier-index a {
+    display: flex;
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--rule);
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.3s ease;
+  }
+
+  .dossier-index a span {
+    color: var(--accent);
+    font-size: 10px;
+  }
+
+  .dossier-index a:hover,
+  .dossier-index a[aria-current='location'] {
+    color: var(--wine);
+    font-weight: 600;
+    border-color: var(--wine);
+  }
+
+  .dossier-main {
+    min-width: 0;
+  }
+
+  .dossier-section {
+    margin-bottom: 58px;
+    scroll-margin-top: 30px;
+  }
+
+  .dossier-section h2 {
+    font-family: var(--serif);
+    font-size: clamp(32px, 4vw, 49px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 10px 0 18px;
+  }
+
+  .editorial-rule {
+    height: 1px;
+    background: var(--rule);
+    margin-bottom: 25px;
+    position: relative;
+  }
+
+  .editorial-rule::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.9s ease;
+  }
+
+  .dossier-section.visible .editorial-rule::after {
+    transform: scaleX(1);
+  }
+
+  .editorial-content {
+    max-width: 75ch;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .editorial-content :global(h2),
+  .editorial-content :global(h3) {
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: 400;
+    margin: 30px 0 14px;
+  }
+
+  .editorial-content :global(p) {
+    margin: 0 0 18px;
+  }
+
+  .editorial-content :global(a) {
+    color: var(--wine);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .editorial-content :global(img) {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .marginalia {
+    border-left: 2px solid var(--accent);
+    background: var(--taupe);
+    padding: 16px 20px;
+    margin: 28px 0;
+    max-width: 65ch;
+  }
+
+  .marginalia p:last-child {
+    font-family: var(--serif);
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 12px;
+  }
+
+  .project-card {
+    border: 1px solid var(--rule);
+    transition:
+      background 0.3s ease,
+      color 0.3s ease;
+  }
+
+  .project-card.featured {
+    grid-column: 1 / -1;
+    background: var(--accent);
+    color: var(--paper);
+    border-color: var(--accent);
+  }
+
+  .project-card:not(.featured):hover,
+  .project-card:not(.featured)[open] {
+    background: var(--taupe);
+  }
+
+  .project-card summary {
+    padding: 24px;
+    list-style: none;
+    cursor: pointer;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .project-meta,
+  .project-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+  }
+
+  .project-card h3 {
+    font-family: var(--serif);
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 22px 0 12px;
+  }
+
+  .project-card p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .project-bottom {
+    margin-top: 20px;
+  }
+
+  .expand-icon {
+    font-size: 23px;
+    transition: transform 0.3s ease;
+  }
+
+  details[open] .expand-icon {
+    transform: rotate(45deg);
+  }
+
+  .project-description {
+    padding: 0 24px 24px;
+    animation: editorial-arrival 0.35s ease both;
+  }
+
+  .project-description a,
+  .timeline-description a {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    font-size: 13px;
+  }
+
+  .capability {
+    display: grid;
+    grid-template-columns: 35px 1fr;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--rule);
+    padding: 16px 0;
+  }
+
+  .capability span {
+    color: var(--accent);
+    font-size: 11px;
+  }
+
+  .capability h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 25px;
+    margin: 0;
+  }
+
+  .timeline {
+    border-left: 1px solid var(--rule);
+    margin-left: 8px;
+    padding-left: 24px;
+  }
+
+  .timeline-entry {
+    position: relative;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 12px;
+  }
+
+  .timeline-entry::before {
+    content: '';
+    position: absolute;
+    left: -29px;
+    top: 25px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .timeline-entry summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    cursor: pointer;
+    list-style: none;
+    padding: 14px 10px;
+  }
+
+  .timeline-date {
+    color: var(--accent);
+    font-size: 11px;
+    margin: 0 0 8px;
+  }
+
+  .timeline-entry h3 {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 400;
+    margin: 0;
+  }
+
+  .timeline-entry[open] {
+    background: var(--taupe);
+  }
+
+  .timeline-description {
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 0 14px 18px;
+    animation: editorial-arrival 0.35s ease both;
+  }
+
+  .dossier :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  @media (pointer: fine) {
+    .dossier a,
+    .dossier summary {
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Ccircle cx='14' cy='14' r='11' fill='%23f7f2e9' stroke='%2380515a'/%3E%3Cpath d='M9 19L19 9M9 9H19V19' fill='none' stroke='%2380515a' stroke-width='1.5'/%3E%3C/svg%3E") 14 14, pointer;
+    }
+  }
+
+  @keyframes editorial-arrival {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 760px) {
+    .dossier-layout {
+      grid-template-columns: 1fr;
+    }
+
+    .dossier-index {
+      position: relative;
+      top: auto;
+    }
+
+    .dossier-index nav {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+  }
+
+  @media (max-width: 540px) {
+    .project-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dossier * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+</style>
+
+<script>
+  const sections = Array.from(
+    document.querySelectorAll<HTMLElement>('.dossier-section'),
+  );
+
+  const links = Array.from(
+    document.querySelectorAll<HTMLAnchorElement>('.dossier-index a'),
+  );
+
+  const progress = document.querySelector<HTMLElement>('.reading-progress');
+
+  function updateReadingPosition() {
+    const height =
+      document.documentElement.scrollHeight - window.innerHeight;
+
+    const percentage =
+      height > 0 ? Math.min(100, Math.max(0, window.scrollY / height * 100)) : 0;
+
+    if (progress) {
+      progress.style.width = `${percentage}%`;
+    }
+
+    let active = sections[0]?.id;
+
+    sections.forEach((section) => {
+      const bounds = section.getBoundingClientRect();
+
+      if (bounds.top < window.innerHeight * 0.85) {
+        section.classList.add('visible');
+      }
+
+      if (bounds.top <= 160) {
+        active = section.id;
+      }
+    });
+
+    links.forEach((link) => {
+      if (link.hash === `#${active}`) {
+        link.setAttribute('aria-current', 'location');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', updateReadingPosition, {
+    passive: true,
+  });
+
+  window.addEventListener('resize', updateReadingPosition);
+
+  document.querySelectorAll('.dossier details').forEach((entry) => {
+    entry.addEventListener('toggle', updateReadingPosition);
+  });
+
+  updateReadingPosition();
+</script>
