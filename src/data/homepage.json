@@ -7,7 +7,53 @@
     "subtitle": "Research · Writing · Strategy",
     "intro": "",
     "animate": true,
-    "portraits": []
+    "portraits": [
+      {
+        "image": "/soundoussehayatyportfolio/Editorial Paper Cutout Portrait.png",
+        "background": "paper"
+      },
+      {
+        "image": "/soundoussehayatyportfolio/Polished Waves in a Cozy Apartment (1).png",
+        "background": "paper"
+      }
+    ]
+  },
+  "stories": {
+    "enabled": true,
+    "eyebrow": "Recent Developments",
+    "title": "Latest Stories",
+    "items": [
+      {
+        "label": "Featured / Political Economy",
+        "title": "The Political Economy of",
+        "emphasis": "Exit Liquidity",
+        "summary": "Financial inclusion and the redistribution of institutional risk.",
+        "status": "December 2026 · Under editorial review",
+        "image": "",
+        "imageAlt": "",
+        "url": ""
+      },
+      {
+        "label": "Ongoing Research",
+        "title": "The Right to Reverse Automation",
+        "emphasis": "",
+        "summary": "Institutional dependency and public digital infrastructure.",
+        "status": "",
+        "image": "",
+        "imageAlt": "",
+        "url": ""
+      },
+      {
+        "label": "Professional News",
+        "title": "EPIS Thinktank Fellowship",
+        "emphasis": "",
+        "summary": "Foreign affairs and security policy.",
+        "status": "",
+        "image": "",
+        "imageAlt": "",
+        "url": ""
+      }
+    ]
   },
   "practice": {
     "eyebrow": "Research · Professional Practice",
@@ -72,43 +118,6 @@
       }
     ]
   },
-  "stories": {
-    "enabled": true,
-    "eyebrow": "Recent Developments",
-    "title": "Latest Stories",
-    "items": [
-      {
-        "label": "Featured / Political Economy",
-        "title": "The Political Economy of",
-        "emphasis": "Exit Liquidity",
-        "summary": "Financial inclusion and the redistribution of institutional risk.",
-        "status": "December 2026 · Under editorial review",
-        "image": "",
-        "imageAlt": "",
-        "url": ""
-      },
-      {
-        "label": "Ongoing Research",
-        "title": "The Right to Reverse Automation",
-        "emphasis": "",
-        "summary": "Institutional dependency and public digital infrastructure.",
-        "status": "",
-        "image": "",
-        "imageAlt": "",
-        "url": ""
-      },
-      {
-        "label": "Professional News",
-        "title": "EPIS Thinktank Fellowship",
-        "emphasis": "",
-        "summary": "Foreign affairs and security policy.",
-        "status": "",
-        "image": "",
-        "imageAlt": "",
-        "url": ""
-      }
-    ]
-  },
   "details": {
     "enabled": true,
     "eyebrow": "Professional Portfolio",
@@ -119,7 +128,7 @@
     "eyebrow": "A Personal Note",
     "title": "Beyond the Portfolio",
     "intro": "Political Science student and interdisciplinary researcher based in Frankfurt am Main, with interests in political economy, public policy and institutional power.",
-    "image": "",
+    "image": "/soundoussehayatyportfolio/5332439672128477954 (1).jpg",
     "imageAlt": "",
     "linkLabel": "Profile & Curriculum Vitae",
     "link": "/profile/"
