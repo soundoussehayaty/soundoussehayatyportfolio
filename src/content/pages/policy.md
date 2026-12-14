@@ -48,7 +48,7 @@ projects:
       Investigation into AI-driven productivity, pricing pressures, corporate
       strategy and the changing economics of technology consulting and
       professional services.
-    cover: /soundoussehayatyportfolio/dicson-0xO50cIbVUc-unsplash.jpg
+    cover: /soundoussehayatyportfolio/sean-pollock-PhYq704ffdA-unsplash.jpg
     description: >-
       A 20-page research and evidence dossier developed during my editorial work
       at Börsen-Zeitung, examining the implications of artificial intelligence
