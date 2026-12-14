@@ -1,6 +1,6 @@
 @use 'sass:color';
 
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
 
 * {
   outline: none;
@@ -20,14 +20,14 @@ a {
   color: inherit;
 }
 
-$title-font: 'Space Grotesk', sans-serif;
+$title-font: 'Newsreader', Georgia, serif;
 $subtitle-font: 'Inter', sans-serif;
-$italic-font: 'Playfair Display', serif;
-$blog-bg: #e9e6e4;
-$body-bg: #121418;
-$title-color: #121418;
-$subtitle-color: #161419;
-$border-color: #94918f;
+$italic-font: 'Newsreader', Georgia, serif;
+$blog-bg: #F7F2E9;
+$body-bg: #50202C;
+$title-color: #342A26;
+$subtitle-color: #342A26;
+$border-color: #BCAD9F;
 
 body {
   background-color: $blog-bg;
