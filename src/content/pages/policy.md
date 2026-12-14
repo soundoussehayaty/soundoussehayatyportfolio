@@ -197,7 +197,7 @@ timeline:
       international affairs and European strategic governance, including the
       geopolitical significance of technology in the Indo-Pacific.
     url: https://strategicyouthcongress.org/syc-2026/
-  - date: https://strategicyouthcongress.org/syc-2026/
+  - date: Jul 2026 - Oct 2026
     title: MainMUN - Crisis Team, Political Research & Scenario Development
     description: >-
       Contributed to the preparatory phase of MainMUN through country-specific
