@@ -226,6 +226,66 @@ timeline:
       Represented the assigned national position of Cuba within the simulation
       framework, examining climate governance and urban development through the
       perspectives of different national and institutional actors.
+  - date: "2027"
+    title: >-
+      MITx MicroMasters Programme in Data, Economics, and Design of Policy -
+      Public Policy Track
+    description: >-
+      Enrolled for coursework within the MITx MicroMasters programme in Data,
+      Economics, and Design of Policy (DEDP), pursuing the Public Policy track.
+
+
+      The programme focuses on the application of economic theory, quantitative
+      research methods, experimental research design and empirical evidence to
+      public policy and development challenges.
+
+
+      Areas of study include microeconomics, data analysis for social
+      scientists, randomised evaluations and applied economic analysis.
+
+
+      Coursework is scheduled to begin in January 2027. The full MicroMasters
+      credential has not yet been awarded.
+    url: https://micromasters.mit.edu/dedp/?utm_source=chatgpt.com
+  - date: December 2026
+    title: >-
+      Impact Evaluation and Development of Policy - Georgetown University &
+      World Bank
+    description: >-
+      Professional coursework in impact evaluation and evidence-based policy
+      development, jointly developed by Georgetown University and the World
+      Bank’s Strategic Impact Evaluation Fund.
+
+
+      The curriculum addresses experimental and quasi-experimental research
+      methods, including randomised evaluations, regression analysis,
+      statistical inference, difference-in-differences and regression
+      discontinuity designs.
+
+
+      The course provides methodological training in assessing the effectiveness
+      of public interventions and development programmes through empirical
+      research.
+  - date: November 2026
+    title: >-
+      University of Leeds - Strengthening Global Health Systems: Policy and
+      Practice
+    description: >-
+      Specialised continuing education in global health governance, health
+      systems analysis and public policy, developed by the University of Leeds.
+
+
+      The coursework examined the relationship between national and global
+      health systems, institutional responses to healthcare inequalities,
+      barriers to service provision and the implementation of universal health
+      coverage.
+
+
+      Through health systems thinking, comparative case studies and
+      scenario-based exercises, the programme addressed the assessment of policy
+      interventions and the development of recommendations to improve healthcare
+      access.
+    url: https://www.futurelearn.com/courses/strengthening-global-health-systems-policy-and-practice
 ---
 ## Areas of interest
 
