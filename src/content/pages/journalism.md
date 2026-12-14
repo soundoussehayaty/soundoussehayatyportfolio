@@ -34,6 +34,15 @@ projects:
       accessible reporting.
     url: https://epis-thinktank.com/fellow/sndsht24-cc6769
     featured: true
+  - title: Financial News Reporting & News Agency Editing
+    category: Financial Journalism & Editorial Writing
+    summary: >-
+      Research, writing and editorial adaptation of news agency dispatches into
+      publication-ready articles covering financial markets, corporate
+      developments and economic affairs.
+    cover: /soundoussehayatyportfolio/pexels-birgitboellinger-37868228.jpg
+    url: https://www.boersen-zeitung.de
+    featured: true
   - title: Social Media, Stock Markets and Retail Investors
     category: Financial Journalism & Interview Research
     summary: >-
@@ -207,15 +216,6 @@ projects:
       interviews and research-led financial journalism with an international
       focus.
     featured: false
-  - title: Financial News Reporting & News Agency Editing
-    category: Financial Journalism & Editorial Writing
-    summary: >-
-      Research, writing and editorial adaptation of news agency dispatches into
-      publication-ready articles covering financial markets, corporate
-      developments and economic affairs.
-    cover: /soundoussehayatyportfolio/pexels-birgitboellinger-37868228.jpg
-    url: https://www.boersen-zeitung.de
-    featured: true
   - title: The Manipulation of Needs and the Illusion of Freedom
     category: Independent Editorial Writing & Political Economy
     summary: >-
