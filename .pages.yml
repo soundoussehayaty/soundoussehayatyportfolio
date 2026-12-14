@@ -279,4 +279,99 @@ content:
           - name: url
             label: External link
             type: string
-    
+  - name: profile
+    label: Profile & CV
+    type: file
+    path: src/data/profile.json
+    format: json
+    fields:
+      - name: firstName
+        label: First name
+        type: string
+        required: true
+
+      - name: lastName
+        label: Last name
+        type: string
+        required: true
+
+      - name: subtitle
+        label: Professional subtitle
+        type: string
+        required: true
+
+      - name: biography
+        label: Personal biography
+        type: text
+
+      - name: portrait
+        label: Editorial portrait
+        type: image
+
+      - name: cv
+        label: Downloadable CV
+        type: file
+
+      - name: email
+        label: Professional email
+        type: string
+        required: true
+
+      - name: linkedin
+        label: LinkedIn profile URL
+        type: string
+
+      - name: sections
+        label: Curriculum Vitae chapters
+        type: object
+        list:
+          min: 8
+          max: 8
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: id
+            label: Chapter identifier
+            type: string
+            readonly: true
+            required: true
+
+          - name: title
+            label: Chapter title
+            type: string
+            required: true
+
+          - name: entries
+            label: Individual entries
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{title}'
+            fields:
+              - name: date
+                label: Date or period
+                type: string
+
+              - name: title
+                label: Organisation or entry title
+                type: string
+                required: true
+
+              - name: role
+                label: Position or subtitle
+                type: string
+
+              - name: description
+                label: Detailed description
+                type: text
+
+              - name: category
+                label: Related portfolio category
+                type: string
+                description: Enter the corresponding professional page slug.
+
+              - name: url
+                label: External link or verification URL
+                type: string
