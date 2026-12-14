@@ -33,7 +33,7 @@ projects:
       translating complex political and regulatory developments into concise,
       accessible reporting.
     url: https://epis-thinktank.com/fellow/sndsht24-cc6769
-    featured: false
+    featured: true
   - title: Social Media, Stock Markets and Retail Investors
     category: Financial Journalism & Interview Research
     summary: >-
@@ -177,7 +177,7 @@ projects:
       audience-oriented editorial communication, alongside newsletter
       composition, digital publication and readership engagement analysis.
     url: https://www.die-welle.de/blog/
-    featured: false
+    featured: true
   - title: Executive Interview Development & Editorial Strategy
     category: Editorial Intelligence
     summary: >-
@@ -206,6 +206,65 @@ projects:
       The initiative was designed to support the development of English-language
       interviews and research-led financial journalism with an international
       focus.
+    featured: false
+  - title: Financial News Reporting & News Agency Editing
+    category: Financial Journalism & Editorial Writing
+    summary: >-
+      Research, writing and editorial adaptation of news agency dispatches into
+      publication-ready articles covering financial markets, corporate
+      developments and economic affairs.
+    cover: /soundoussehayatyportfolio/pexels-birgitboellinger-37868228.jpg
+    url: https://www.boersen-zeitung.de
+    featured: true
+  - title: The Manipulation of Needs and the Illusion of Freedom
+    category: Independent Editorial Writing & Political Economy
+    summary: >-
+      An independent essay examining the relationship between consumer culture,
+      advertising, manufactured needs and individual autonomy through critical
+      political economy and social theory.
+    cover: /soundoussehayatyportfolio/pexels-joerg-hartmann-626385254-24860433.jpg
+    description: >-
+      Published independently on Medium, this article adapts selected sections
+      of my earlier research on alienation and freedom under capitalism for a
+      wider readership.
+
+
+      Drawing on political philosophy, critical theory and social psychology,
+      the essay examines how commercial communication and consumer culture shape
+      individual desires, perceptions of freedom and social identity.
+
+
+      The article represents an exercise in translating academic theoretical
+      research into accessible long-form editorial writing while retaining its
+      intellectual framework and source references.
+    year: "2024"
+    url: https://medium.com/@sndsht24/the-manipulation-of-needs-and-the-illusion-of-freedom-how-capitalism-teaches-us-to-want-2597b08ad5f6
+    featured: false
+  - title: Jolly Designs - French Editorial Content & Newsletter Production
+    category: Multilingual Editorial Writing
+    summary: >-
+      French-language editorial writing, newsletter development, product
+      storytelling and localisation for an international educational toy brand.
+    cover: /soundoussehayatyportfolio/Screenshot_2026-01-28_at_02.08.31.avif
+    description: >-
+      Developed original French-language editorial content for Jolly Designs as
+      part of its activities in the French market.
+
+
+      My responsibilities encompassed newsletter writing, website articles and
+      content, product descriptions, campaign copy and customer-facing
+      communications across multiple digital publishing channels.
+
+
+      The work involved adapting educational concepts, product narratives and
+      brand communication to French-speaking audiences, combining linguistic
+      accuracy with cultural relevance and audience-specific editorial
+      judgement.
+
+
+      I also contributed to multilingual content development in collaboration
+      with international teams in Germany, France and India.
+    url: https://jolly-designs.com/fr
     featured: false
 timeline: []
 ---
