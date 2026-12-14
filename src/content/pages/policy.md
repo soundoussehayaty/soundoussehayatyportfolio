@@ -16,8 +16,19 @@ projects:
       Analysis of proposed federal AI oversight, corporate liability, frontier
       AI restrictions, national security considerations and the institutional
       design of AI regulation.
+    status: Published
     year: "2026"
     url: https://epis-thinktank.com/publications/the-future-of-us-ai-governance-under-a-democratic-congress
+    featured: false
+  - title: US–Israel Defence Cooperation and the National Defense Authorization Act
+    category: Published
+    summary: >-
+      Examination of US–Israeli defence-industrial integration, congressional
+      oversight, lobbying, civil-society opposition and the changing
+      institutional structure of bilateral security cooperation.
+    status: Published
+    year: "2026"
+    url: https://epis-thinktank.com/publications/us-israeli-defence-integration-proposals-cut-from-1-15-trillion-defence-bill-drafts
     featured: false
 timeline: []
 ---
