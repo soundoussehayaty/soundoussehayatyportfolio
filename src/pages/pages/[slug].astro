@@ -137,16 +137,9 @@ const sections = [
               <h2>Professional Capabilities</h2>
               <div class="editorial-rule" />
 
-            
-<div class="capability-tags">
-  {data.capabilities.map((capability) => (
-    <span class="capability-tag">
-      {capability}
-    </span>
-  ))}
-</div>
-
-                  </div>
+              <div class="capability-tags">
+                {data.capabilities.map((capability) => (
+                  <span class="capability-tag">{capability}</span>
                 ))}
               </div>
             </section>
@@ -164,17 +157,6 @@ const sections = [
                 {data.timeline.map((entry) => (
                   <details class="timeline-entry">
                     <summary>
-
-{project.cover && (
-  <div class="project-cover">
-    <img
-      src={project.cover}
-      alt={project.coverAlt || ''}
-      loading="lazy"
-      decoding="async"
-    />
-  </div>
-)}
 
                       <div>
                         <p class="timeline-date">{entry.date}</p>
@@ -203,82 +185,6 @@ const sections = [
   </div>
 </BaseLayout>
 
-  /* Portfolio card refinement */
-<style>
-  .project-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: stretch;
-    gap: 16px;
-  }
-
-  .project-grid > .project-card {
-    min-width: 0;
-    background: var(--taupe);
-    color: var(--ink);
-    border: 1px solid var(--rule);
-    transition:
-      background 0.35s ease,
-      color 0.35s ease,
-      border-color 0.35s ease;
-  }
-
-  .project-grid > .project-card.featured {
-    grid-column: auto;
-  }
-
-  .project-grid > .project-card:hover:not([open]) {
-    background: #d2bcae;
-    border-color: var(--accent);
-  }
-
-  .project-grid > .project-card[open] {
-    background: var(--wine);
-    color: var(--paper);
-    border-color: var(--wine);
-  }
-
-  .project-card summary {
-    display: flex;
-    flex-direction: column;
-    box-sizing: border-box;
-    min-height: 340px;
-    padding: clamp(20px, 3vw, 30px);
-  }
-
-  .project-card:not([open]) > summary {
-    height: 100%;
-  }
-
-  .project-card h3 {
-    overflow-wrap: anywhere;
-    font-size: clamp(25px, 2.8vw, 34px);
-  }
-
-  .project-bottom {
-    margin-top: auto;
-    padding-top: 24px;
-  }
-
-  .project-card[open] .project-description {
-    padding: 24px;
-    border-top: 1px solid rgba(247, 242, 233, 0.25);
-  }
-
-  .project-card[open] .project-description a {
-    color: var(--paper);
-  }
-
-  @media (max-width: 650px) {
-    .project-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .project-card summary {
-      min-height: 280px;
-    }
-  }
-<style>
 <style>
   .dossier {
     --paper: #f7f2e9;
@@ -477,38 +383,6 @@ const sections = [
     margin: 0;
   }
 
-  .project-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
-    gap: 12px;
-  }
-
-  .project-card {
-    border: 1px solid var(--rule);
-    transition:
-      background 0.3s ease,
-      color 0.3s ease;
-  }
-
-  .project-card.featured {
-    grid-column: 1 / -1;
-    background: var(--accent);
-    color: var(--paper);
-    border-color: var(--accent);
-  }
-
-  .project-card:not(.featured):hover,
-  .project-card:not(.featured)[open] {
-    background: var(--taupe);
-  }
-
-  .project-card summary {
-    padding: 24px;
-    list-style: none;
-    cursor: pointer;
-  }
-
   summary::-webkit-details-marker {
     display: none;
   }
@@ -535,10 +409,6 @@ const sections = [
     line-height: 1.6;
   }
 
-  .project-bottom {
-    margin-top: 20px;
-  }
-
   .expand-icon {
     font-size: 23px;
     transition: transform 0.3s ease;
@@ -558,27 +428,6 @@ const sections = [
     text-decoration: underline;
     text-underline-offset: 4px;
     font-size: 13px;
-  }
-
-  .capability {
-    display: grid;
-    grid-template-columns: 35px 1fr;
-    align-items: center;
-    gap: 12px;
-    border-bottom: 1px solid var(--rule);
-    padding: 16px 0;
-  }
-
-  .capability span {
-    color: var(--accent);
-    font-size: 11px;
-  }
-
-  .capability h3 {
-    font-family: var(--serif);
-    font-weight: 400;
-    font-size: 25px;
-    margin: 0;
   }
 
   .timeline {
@@ -679,12 +528,6 @@ const sections = [
     }
   }
 
-  @media (max-width: 540px) {
-    .project-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-
   @media (prefers-reduced-motion: reduce) {
     .dossier * {
       animation: none !important;
@@ -764,8 +607,10 @@ const sections = [
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
-    min-height: 280px;
+    min-height: 240px;
     padding: clamp(20px, 3vw, 30px);
+    list-style: none;
+    cursor: pointer;
   }
 
   .project-card:not([open]) > summary {
@@ -843,7 +688,7 @@ const sections = [
     }
 
     .project-card > summary {
-      min-height: 240px;
+      min-height: 200px;
       padding: 20px;
     }
 
