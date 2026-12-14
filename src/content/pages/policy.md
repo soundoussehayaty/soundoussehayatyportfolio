@@ -127,7 +127,105 @@ projects:
     status: "Completed "
     year: "2026"
     featured: false
-timeline: []
+timeline:
+  - date: November 2026 – Present
+    title: EPIS Think Tank - Research Fellow, Foreign Affairs & Security Policy
+    description: >-
+      Research fellowship within an international policy research network,
+      contributing analysis of United States domestic and foreign policy,
+      legislative developments, regulatory affairs and international security.
+
+
+      Published contributions encompass federal artificial intelligence
+      governance, congressional policymaking, bilateral defence cooperation and
+      international trade policy.
+    url: https://epis-thinktank.com/fellow/sndsht24-cc6769
+  - date: July 2026 – Current
+    title: Moroccan Youth Diplomats - Policy Advisor
+    description: >
+      Selected as a delegation advisor for Moroccan Youth Diplomats’ NAIMUN LXIV
+      and U.S. Diplomacy Programme, originally scheduled for February 2027.
+
+
+      The appointment concerned the preparation of a Moroccan delegation for an
+      international programme combining multilateral diplomacy, political
+      education and planned engagement with diplomatic, academic and
+      governmental institutions in the United States.
+    url: https://www.youthdiplomats.ma/
+  - date: 30 October – 1 November 2026
+    title: >-
+      Young Journal of European Affairs - Academic Discussant, Conference Team &
+      Panel Moderation
+    description: >-
+      Contributed to the Young Journal of European Affairs Student Conference
+      2026, “Integration or Fragmentation? The European Union’s Next Chapter,”
+      at Goethe University Frankfurt.
+
+
+      As an academic discussant, I examined research concerning the
+      institutional autonomy of the European External Action Service and its
+      relationship with the European Commission in the programming of
+      NDICI–Global Europe, developing critical feedback on its theoretical
+      framework, methodology and interpretation of institutional autonomy.
+
+
+      My conference responsibilities also included speaker coordination, session
+      preparation and contributions to the moderation of the panel “Integration
+      or Fragmentation from Within,” bringing together representatives of
+      academic research, policy institutions and civil society.
+
+
+      Additionally, I participated in the workshop “From Academic Paper to
+      Policy Message: Writing for the European Parliament,” facilitated by
+      Andreas Maurer and Kalkidan Tappeiner from the University of Innsbruck.
+    url: https://yjea.org/conference-2026/
+  - date: 22 October 2026
+    title: Strategic Youth Congress - Junge DGAP, German Council on Foreign Relations
+    description: >-
+      Participated in the Strategic Youth Congress 2026, organised by Junge DGAP
+      at the Italian Embassy in Berlin under the theme “Technology Meets World
+      Order.”
+
+
+      The congress examined the geopolitical implications of technological
+      transformation, including European technological sovereignty,
+      international technology diplomacy, critical infrastructure, economic
+      security and strategic dependencies.
+
+
+      My engagement focused on the relationship between emerging technologies,
+      international affairs and European strategic governance, including the
+      geopolitical significance of technology in the Indo-Pacific.
+    url: https://strategicyouthcongress.org/syc-2026/
+  - date: https://strategicyouthcongress.org/syc-2026/
+    title: MainMUN - Crisis Team, Political Research & Scenario Development
+    description: >-
+      Contributed to the preparatory phase of MainMUN through country-specific
+      political research, geopolitical briefings and assistance in developing
+      scenarios for an international diplomatic crisis simulation.
+
+
+      Over approximately three months of active research contributions, I
+      assisted in contextualising political developments and developing material
+      for the Crisis Team.
+
+
+      I concluded my involvement in October 2026, before the conference itself,
+      following a reassessment of the collaborative environment and
+      opportunities for meaningful contribution within the team.
+    url: https://www.mainmun.de/
+  - date: September 2026
+    title: DLMUN Climate Summit VI - Multilateral Climate Diplomacy
+    description: >-
+      Participated in the UN-Habitat committee of DLMUN Climate Summit VI,
+      engaging in a multilateral diplomatic simulation addressing sustainable
+      urban development, international cooperation and the implementation of the
+      New Urban Agenda.
+
+
+      Represented the assigned national position of Cuba within the simulation
+      framework, examining climate governance and urban development through the
+      perspectives of different national and institutional actors.
 ---
 ## Areas of interest
 
