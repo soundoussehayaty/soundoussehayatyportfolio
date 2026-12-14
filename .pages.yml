@@ -7,6 +7,231 @@ settings:
     merge: true
 
 content:
+  - name: homepage
+    label: Homepage
+    type: file
+    path: src/data/homepage.json
+    format: json
+    fields:
+      - name: hero
+        label: Editorial masthead
+        type: object
+        fields:
+          - name: enabled
+            label: Show masthead
+            type: boolean
+            default: true
+          - name: eyebrow
+            label: Small heading
+            type: string
+          - name: firstName
+            label: First name
+            type: string
+            required: true
+          - name: lastName
+            label: Last name
+            type: string
+            required: true
+          - name: subtitle
+            label: Professional subtitle
+            type: string
+          - name: intro
+            label: Optional introduction
+            type: text
+          - name: animate
+            label: Enable scroll-driven portrait changes
+            type: boolean
+            default: true
+          - name: portraits
+            label: Portrait sequence
+            type: object
+            fields:
+              - name: image
+                label: Approved portrait
+                type: image
+                required: true
+              - name: imageAlt
+                label: Image description
+                type: string
+                description: Describe the portrait for accessibility.
+              - name: background
+                label: Backdrop colour
+                type: select
+                options:
+                  values:
+                    - name: paper
+                      label: Parchment
+                    - name: rose
+                      label: Muted rose
+                    - name: olive
+                      label: Muted olive
+                    - name: wine
+                      label: Bordeaux
+                default: paper
+            list:
+              max: 3
+              collapsible:
+                collapsed: true
+                summary: '{index}. {imageAlt}'
+            description: Upload approved transparent PNG or WebP images. Order controls the scroll sequence. Leave empty for
+              a typography-only masthead.
+      - name: stories
+        label: Latest stories and updates
+        type: object
+        fields:
+          - name: enabled
+            label: Show section
+            type: boolean
+            default: true
+          - name: eyebrow
+            label: Small heading
+            type: string
+          - name: title
+            label: Section title
+            type: string
+            required: true
+          - name: items
+            label: Story cards
+            type: object
+            fields:
+              - name: label
+                label: Category or label
+                type: string
+              - name: title
+                label: Headline
+                type: string
+                required: true
+              - name: emphasis
+                label: Optional italic ending
+                type: string
+              - name: summary
+                label: Summary
+                type: text
+              - name: status
+                label: Date / publication status
+                type: string
+              - name: image
+                label: Optional cover image
+                type: image
+              - name: imageAlt
+                label: Cover image description
+                type: string
+              - name: url
+                label: Article or project link
+                type: string
+                description: Use an HTTPS URL or a site-relative path.
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{title}'
+            description: The first story is featured. Reorder to change the featured story; add or remove items whenever needed.
+      - name: practice
+        label: Areas of Practice
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small heading
+            type: string
+          - name: title
+            label: Section title
+            type: string
+            required: true
+          - name: intro
+            label: Introduction
+            type: text
+          - name: categories
+            label: Practice cards
+            type: object
+            fields:
+              - name: id
+                label: Internal identifier
+                type: string
+                readonly: true
+                required: true
+              - name: slug
+                label: Page slug
+                type: string
+                readonly: true
+                required: true
+              - name: title
+                label: Display title
+                type: string
+                required: true
+              - name: description
+                label: Card description
+                type: text
+              - name: detail
+                label: Detailed description
+                type: text
+            list:
+              min: 8
+              max: 8
+              collapsible:
+                collapsed: true
+                summary: '{title}'
+            description: Reorder the eight existing categories; titles and descriptions can change without altering page URLs.
+      - name: details
+        label: Explore My Work
+        type: object
+        fields:
+          - name: enabled
+            label: Show detailed practice list
+            type: boolean
+            default: true
+          - name: eyebrow
+            label: Small heading
+            type: string
+          - name: title
+            label: Section title
+            type: string
+            required: true
+      - name: about
+        label: Beyond the Portfolio
+        type: object
+        fields:
+          - name: enabled
+            label: Show personal section
+            type: boolean
+            default: true
+          - name: eyebrow
+            label: Small heading
+            type: string
+          - name: title
+            label: Section title
+            type: string
+            required: true
+          - name: intro
+            label: Personal introduction
+            type: text
+          - name: image
+            label: Personal portrait
+            type: image
+          - name: imageAlt
+            label: Portrait description
+            type: string
+          - name: linkLabel
+            label: Link label
+            type: string
+          - name: link
+            label: Link destination
+            type: string
+            description: Use /profile/ until a separate About page is created.
+      - name: sidebar
+        label: Sidebar
+        type: object
+        fields:
+          - name: label
+            label: Publication name
+            type: string
+          - name: profileLink
+            label: Profile link label
+            type: string
+          - name: location
+            label: Location
+            type: string
+          - name: tagline
+            label: Footer tagline
+            type: string
   - name: posts
     label: Publications
     type: collection
