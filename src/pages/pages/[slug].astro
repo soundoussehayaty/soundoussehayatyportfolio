@@ -102,8 +102,21 @@ const sections = [
                       { featured: project.featured },
                     ]}
                   >
-                    <summary>
-                      <div class="project-meta">
+                 
+<summary>
+  {project.cover && (
+    <div class="project-cover">
+      <img
+        src={project.cover}
+        alt={project.coverAlt || ''}
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )}
+
+  <div class="project-meta">
+
                         <span>{project.category ?? 'Project'}</span>
                         <span>{project.year}</span>
                       </div>
