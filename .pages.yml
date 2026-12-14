@@ -169,4 +169,114 @@ content:
       - name: body
         label: Project description
         type: rich-text
-      
+  - name: pages
+    label: Website Pages
+    type: collection
+    path: src/content/pages
+    subfolders: false
+    filename:
+      template: '{primary}.md'
+      field: create
+    view:
+      fields: [title, number, description]
+      primary: title
+
+    fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
+
+      - name: description
+        label: Page introduction
+        type: text
+        required: true
+
+      - name: number
+        label: Editorial number
+        type: string
+        description: Optional category number, such as 01.
+
+      - name: body
+        label: Overview and main content
+        type: rich-text
+
+      - name: marginalia
+        label: Editorial note
+        type: text
+
+      - name: capabilities
+        label: Professional capabilities
+        type: string
+        list: true
+        default: []
+
+      - name: projects
+        label: Selected projects
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: title
+            label: Project title
+            type: string
+            required: true
+
+          - name: category
+            label: Project category
+            type: string
+
+          - name: summary
+            label: Short description
+            type: text
+            required: true
+
+          - name: description
+            label: Expandable description
+            type: text
+
+          - name: status
+            label: Project status
+            type: string
+
+          - name: year
+            label: Year or period
+            type: string
+
+          - name: url
+            label: External link
+            type: string
+
+          - name: featured
+            label: Featured project
+            type: boolean
+            default: false
+
+      - name: timeline
+        label: Professional timeline
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{date} — {title}'
+        fields:
+          - name: date
+            label: Date or period
+            type: string
+            required: true
+
+          - name: title
+            label: Event or experience
+            type: string
+            required: true
+
+          - name: description
+            label: Expandable description
+            type: text
+
+          - name: url
+            label: External link
+            type: string
+    
