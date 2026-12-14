@@ -1,52 +1,468 @@
 {
   "firstName": "Soundousse",
   "lastName": "Hayaty",
-  "subtitle": "Research, writing and interdisciplinary professional practice.",
-  "biography": "",
+  "subtitle": "Political Science · Research & Analysis · Strategic Communication",
+  "biography": "I am a Political Science undergraduate at Goethe University Frankfurt, with a minor in Sociology. My work spans academic research, political economy, policy analysis, financial journalism, strategic communication and digital projects. I am particularly interested in how institutional, economic and technological change shapes political participation, work and social inclusion. Alongside independent research, I have worked in editorial production, corporate communications, international market development and digital education. Across these fields, I combine multilingual research, empirical methods, editorial judgement and practical digital skills.",
   "portrait": "",
   "cv": "",
   "email": "sndsht24@gmail.com",
-  "linkedin": "https://www.linkedin.com/in/soundousse-hayaty/",
+  "linkedin": "https://www.linkedin.com/in/soundoussehayaty/",
   "sections": [
     {
       "id": "experience",
       "title": "Professional Experience",
-      "entries": []
+      "entries": [
+        {
+          "date": "Aug–Nov 2026",
+          "title": "Börsen-Zeitung / WM Gruppe",
+          "role": "Editorial Working Student",
+          "description": "Researched financial, corporate, economic and regulatory developments; drafted and edited wire-based articles, prepared interviews and contributed to Börsen-Zeitung Update, Inside Börsenplatz, Erstnotiz and other editorial formats. Analysed audience and publication metrics in Excel and developed a Python-assisted reporting workflow.",
+          "category": "journalism",
+          "url": ""
+        },
+        {
+          "date": "2025–2026",
+          "title": "BCC Business Communications Consulting",
+          "role": "Public Relations Assistant",
+          "description": "Conducted stakeholder profiling, organisational research, media monitoring and target-audience analysis. Supported corporate event management, client briefings, visual presentations, editorial work and internal and external website communication, including Die Welle Frankfurt.",
+          "category": "communications",
+          "url": ""
+        },
+        {
+          "date": "2025–2026",
+          "title": "Jolly Designs GmbH",
+          "role": "Marketing Coordinator – French Market Development",
+          "description": "Conducted market, competitor and audience research and evaluated communication performance. Coordinated international partners, French-market localisation, multilingual content, newsletters, e-commerce platforms and digital campaigns.",
+          "category": "consulting",
+          "url": ""
+        },
+        {
+          "date": "2025–2026",
+          "title": "IKC Immobilien GmbH",
+          "role": "Digital Communications & Marketing",
+          "description": "Supported website development, content management and visual presentation of corporate and property information. Researched prospective clients and partners and contributed to business development, event preparation and external communications.",
+          "category": "digital",
+          "url": ""
+        },
+        {
+          "date": "2024–2025",
+          "title": "studiumdigitale – Goethe University Frankfurt",
+          "role": "Student Assistant – Digital Learning & Educational Media",
+          "description": "Produced, edited, transcribed and quality-checked lecture recordings and digital learning materials. Supported accessible educational content, teaching workflows and workshop preparation.",
+          "category": "digital",
+          "url": ""
+        },
+        {
+          "date": "2023",
+          "title": "easyLEARN",
+          "role": "French Teacher & English Tutor",
+          "description": "Provided French language teaching and English tutoring.",
+          "category": "workshops",
+          "url": ""
+        },
+        {
+          "date": "2021",
+          "title": "Ibn Khaldun Fiduciary",
+          "role": "Administrative Intern",
+          "description": "Supported administrative work during an internship.",
+          "category": "consulting",
+          "url": ""
+        }
+      ]
     },
     {
       "id": "education",
       "title": "Academic Background",
-      "entries": []
+      "entries": [
+        {
+          "date": "2024–Present",
+          "title": "Goethe University Frankfurt",
+          "role": "B.A. Political Science · Minor in Sociology",
+          "description": "Academic training in political theory, international relations, comparative politics, qualitative and quantitative research, interpretative social research and empirical research design.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "2023–2024",
+          "title": "Hochschule Anhalt",
+          "role": "Studienkolleg – Social Sciences (G-Kurs)",
+          "description": "Completed the Feststellungsprüfung university entrance qualification.",
+          "category": "",
+          "url": ""
+        },
+        {
+          "date": "2021–2022",
+          "title": "Université Hassan II, Morocco",
+          "role": "Undergraduate Studies in Psychology",
+          "description": "Earlier undergraduate studies in psychology.",
+          "category": "",
+          "url": ""
+        },
+        {
+          "date": "2021",
+          "title": "French International Baccalaureate",
+          "role": "Secondary Education",
+          "description": "Completed the French International Baccalaureate.",
+          "category": "",
+          "url": ""
+        }
+      ]
     },
     {
       "id": "research",
       "title": "Research & Publications",
-      "entries": []
+      "entries": [
+        {
+          "date": "2026–Present",
+          "title": "Generative AI and the Transformation of Work",
+          "role": "Current empirical research",
+          "description": "Contributed to a seminar experiment examining substitution and augmentation of human work by generative AI across social work, academic research and market research. Examines task-level changes and participant assessments of AI capabilities.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "2026–Present",
+          "title": "Doctoral Research Support – Institute of Philosophy",
+          "role": "Goethe University Frankfurt",
+          "description": "Multilingual literature searches, comparative analysis of primary sources and critical editions, bibliographic verification and structured research dossiers on Averroes and Aristotelian thought.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "Ongoing",
+          "title": "Here for Labour, Not for Life: The Terms of Migrant Incorporation in Europe",
+          "role": "Independent comparative research",
+          "description": "Examines labour migration governance in Germany, France and Italy, focusing on economic incorporation, conditional belonging and durable political membership through comparative documentary analysis.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "2025–2026",
+          "title": "Youth, Protest, and the Crisis of Representation in Morocco",
+          "role": "Independent research",
+          "description": "Examines youth political mobilisation, institutional trust, economic marginalisation and representation through qualitative research and academic literature.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "Sep 2025",
+          "title": "Imagining a Democracy Beyond Capitalism: Redistribution, Welfare, and the Civic Duty of Labor",
+          "role": "Independent academic paper · Zenodo deposit",
+          "description": "Normative political analysis of democratic institutions, redistribution, labour and civic participation. DOI: 10.5281/zenodo.17218163.",
+          "category": "research",
+          "url": "https://doi.org/10.5281/zenodo.17218163"
+        },
+        {
+          "date": "In development",
+          "title": "Conditional Belonging in Europe",
+          "role": "Empirical research design",
+          "description": "Questionnaire-based research design examining citizenship, migration and institutional inclusion.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "2026 · Manuscript in development",
+          "title": "The Democratisation of Financial Risk",
+          "role": "Political economy research",
+          "description": "Examines financialisation, retail investor participation, financial inclusion and the allocation of institutional risk.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "2026",
+          "title": "Institutional Autonomy and European External Action",
+          "role": "Academic discussant briefing",
+          "description": "Examines research on the European External Action Service and European Commission, including operational autonomy, principal–agent relationships and the limits of interview evidence.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "2025",
+          "title": "Emotional Legacies in International Relations: Collective Trauma and the Shaping of World Politics",
+          "role": "Independent academic writing",
+          "description": "Explores collective trauma and its implications for world politics.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "Selected academic writing",
+          "title": "Democracy as Performance: Can Deliberation Survive the Politics of Spectacle?",
+          "role": "Political theory essay",
+          "description": "Explores deliberation, democratic practice and political spectacle.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "Selected academic writing",
+          "title": "Alienation and the Illusion of Freedom in Capitalism",
+          "role": "Political theory essay",
+          "description": "Examines alienation and freedom in contemporary capitalist society.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "Selected academic writing",
+          "title": "Exploring Reproductive Rituals",
+          "role": "Social and cultural research essay",
+          "description": "Examines sexual initiation rites, social identity and power across cultural contexts.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "Research profiles",
+          "title": "ORCID",
+          "role": "Researcher identifier",
+          "description": "Research profile and selected academic outputs.",
+          "category": "",
+          "url": "https://orcid.org/0009-0008-2687-9283"
+        }
+      ]
     },
     {
       "id": "affiliations",
       "title": "Fellowships & Affiliations",
-      "entries": []
+      "entries": [
+        {
+          "date": "Dec 2026–Present",
+          "title": "EPIS Thinktank",
+          "role": "Research Fellow – Foreign Affairs & Security Policy",
+          "description": "Researches international political, economic, legislative and security developments, with a focus on the United States desk. Produces analytical news briefs based on institutional and primary sources.",
+          "category": "policy",
+          "url": ""
+        },
+        {
+          "date": "2026",
+          "title": "Moroccan Youth Diplomats",
+          "role": "Delegation Advisor",
+          "description": "Supported delegation preparation and mentoring for international diplomacy programmes.",
+          "category": "policy",
+          "url": ""
+        },
+        {
+          "date": "2026",
+          "title": "Aspire Leaders Program",
+          "role": "Leadership development programme",
+          "description": "Participation in leadership and professional development.",
+          "category": "",
+          "url": ""
+        },
+        {
+          "date": "2026",
+          "title": "Young Titans Berlin",
+          "role": "Leadership seminar",
+          "description": "Selected for leadership development programming.",
+          "category": "",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "CareerCompass",
+          "role": "Volunteer Coach",
+          "description": "Volunteer coaching and career-oriented support.",
+          "category": "workshops",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Goethe University Buddy Programme",
+          "role": "International Student Support",
+          "description": "Participated in peer support for international students.",
+          "category": "workshops",
+          "url": ""
+        }
+      ]
     },
     {
       "id": "engagements",
       "title": "Conferences & Engagements",
-      "entries": []
+      "entries": [
+        {
+          "date": "Oct–Nov 2026",
+          "title": "Young Journal of European Affairs – Student Conference",
+          "role": "Conference Team · Panel Moderator · Academic Discussant",
+          "description": "Supported conference organisation, speaker coordination and session delivery. Moderated discussions and examined research on institutional autonomy and European external action.",
+          "category": "events",
+          "url": ""
+        },
+        {
+          "date": "Oct 2026",
+          "title": "DGAP Strategic Youth Congress",
+          "role": "Participant",
+          "description": "Engagement with foreign and security policy discussions.",
+          "category": "policy",
+          "url": ""
+        },
+        {
+          "date": "Nov 2026",
+          "title": "Mini Model NATO Frankfurt",
+          "role": "Luxembourg Delegate",
+          "description": "Participated in a simulation of NATO diplomacy and multilateral negotiations.",
+          "category": "policy",
+          "url": ""
+        },
+        {
+          "date": "2026",
+          "title": "MainMUN Frankfurt",
+          "role": "Crisis Team",
+          "description": "Political research and international affairs scenario development for a Model United Nations crisis simulation.",
+          "category": "policy",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "DLMUN Climate Summit VI",
+          "role": "Delegate",
+          "description": "Participated in a climate diplomacy simulation.",
+          "category": "policy",
+          "url": ""
+        },
+        {
+          "date": "2025–2026",
+          "title": "University Seminar Facilitation",
+          "role": "Discussion Design & Moderation",
+          "description": "Designed and facilitated an interactive discussion on U.S. foreign-policy influence and human rights in Africa using digital polling and country-based group exercises.",
+          "category": "workshops",
+          "url": ""
+        }
+      ]
     },
     {
       "id": "qualifications",
       "title": "Qualifications & Certifications",
-      "entries": []
+      "entries": [
+        {
+          "date": "",
+          "title": "Frankfurter Tutor*innenqualifizierung",
+          "role": "Goethe University Frankfurt",
+          "description": "Training in higher-education teaching, academic facilitation, discussion-based learning and tutor development.",
+          "category": "workshops",
+          "url": ""
+        },
+        {
+          "date": "2026–Present",
+          "title": "Peer-Trainer*in für Schlüsselkompetenzen",
+          "role": "Goethe University Frankfurt · Qualification in progress",
+          "description": "Training pathway in workshop design, moderation and facilitation of transferable-skills learning.",
+          "category": "workshops",
+          "url": ""
+        }
+      ]
     },
     {
       "id": "skills",
       "title": "Professional & Technical Skills",
-      "entries": []
+      "entries": [
+        {
+          "date": "",
+          "title": "Qualitative Research",
+          "role": "Methods",
+          "description": "Literature reviews, primary and secondary source analysis, comparative document analysis, multilingual research, qualitative interviewing, interpretative methods and ethnographic observation.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Empirical Research & Statistics",
+          "role": "Methods",
+          "description": "Questionnaire design, operationalisation, experimental design, data preparation, descriptive statistics and interpretation of findings.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Data Analysis & Visualisation",
+          "role": "Tools",
+          "description": "Excel, Python, R and Stata; data cleaning, performance reporting, visualisation and analytical workflow development.",
+          "category": "research",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Policy & Institutional Analysis",
+          "role": "Practice",
+          "description": "Legislative and institutional document analysis, political economy, international affairs, research briefings and comparative governance research.",
+          "category": "policy",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Editorial & Scientific Communication",
+          "role": "Practice",
+          "description": "News and analytical writing, wire-based reporting, editing, newsletters, interview preparation, bibliographic documentation and presentation of research.",
+          "category": "journalism",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Consulting & Strategy",
+          "role": "Practice",
+          "description": "Stakeholder profiling, market and competitor research, audience analysis, organisational research, client briefing materials and performance evaluation.",
+          "category": "consulting",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Corporate Communications & Design",
+          "role": "Practice & Tools",
+          "description": "Public relations, internal and external communication, multilingual content, Canva, Figma, PowerPoint and WordPress.",
+          "category": "communications",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Event Management & Facilitation",
+          "role": "Practice",
+          "description": "Speaker coordination, conference organisation, corporate event support, moderation, workshop preparation and academic facilitation.",
+          "category": "events",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Digital Education & Media",
+          "role": "Practice & Tools",
+          "description": "Lecture recording, editing, transcription, accessibility, multimedia quality assurance and Moodle.",
+          "category": "digital",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Digital Marketing & E-commerce",
+          "role": "Tools",
+          "description": "Shopify, Amazon, Etsy, Klaviyo, CleverReach, Storyclash and Gorgias; localisation, newsletters and marketplace operations.",
+          "category": "consulting",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "AI & Workflow Automation",
+          "role": "Tools",
+          "description": "Claude, ChatGPT, AI-assisted coding and technical problem-solving, Python-assisted reporting and GitHub-based portfolio development.",
+          "category": "digital",
+          "url": ""
+        },
+        {
+          "date": "",
+          "title": "Project & Knowledge Management",
+          "role": "Tools",
+          "description": "Microsoft Office, Google Workspace, Zotero, Slack, Trello and ClickUp.",
+          "category": "",
+          "url": ""
+        }
+      ]
     },
     {
       "id": "languages",
       "title": "Languages",
-      "entries": []
+      "entries": [
+        {
+          "date": "",
+          "title": "Language Proficiency",
+          "role": "Multilingual communication",
+          "description": "Moroccan Arabic (Darija) – native; English, French and Modern Standard Arabic – fluent; German – C2; Maltese – proficient; Spanish – elementary; Latin – basic; Korean – reading knowledge.",
+          "category": "",
+          "url": ""
+        }
+      ]
     }
   ]
 }
