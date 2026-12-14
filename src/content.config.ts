@@ -42,4 +42,16 @@ const work = defineCollection({
   }),
 });
 
-export const collections = { posts, featured, work };
+const pages = defineCollection({
+  loader: glob({
+    pattern: '*.md',
+    base: './src/content/pages',
+  }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    capabilities: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { posts, featured, work, pages };
