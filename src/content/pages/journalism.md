@@ -10,6 +10,30 @@ description: >-
 number: "02"
 capabilities: []
 projects:
+  - title: EPIS - Foreign Affairs & Policy Journalism
+    category: International Affairs & Policy Reporting
+    summary: >-
+      Research-led policy journalism examining legislative developments,
+      international security, technology governance and economic policy in the
+      United States.
+    cover: /soundoussehayatyportfolio/pexels-tima-miroshnichenko-9572355.jpg
+    description: >-
+      Contributing to EPIS Think Tank’s Foreign Affairs and Security Policy
+      division through research and editorial writing focused on United States
+      politics and international affairs.
+
+
+      Published reporting examines congressional policymaking, artificial
+      intelligence governance, bilateral defence cooperation and international
+      trade disputes.
+
+
+      The editorial process involves monitoring policy developments, examining
+      legislative documents and institutional sources, verifying information and
+      translating complex political and regulatory developments into concise,
+      accessible reporting.
+    url: https://epis-thinktank.com/fellow/sndsht24-cc6769
+    featured: false
   - title: Social Media, Stock Markets and Retail Investors
     category: Financial Journalism & Interview Research
     summary: >-
@@ -152,6 +176,36 @@ projects:
       The work combined local journalism, corporate publishing and
       audience-oriented editorial communication, alongside newsletter
       composition, digital publication and readership engagement analysis.
+    url: https://www.die-welle.de/blog/
+    featured: false
+  - title: Executive Interview Development & Editorial Strategy
+    category: Editorial Intelligence
+    summary: >-
+      Development of a structured English-language interview pipeline
+      identifying 40 prospective interviewees across international finance,
+      technology, industry and economic affairs.
+    cover: /soundoussehayatyportfolio/boez-umstellung-september-2022202-v162x100-940x580-1.jpg
+    description: >-
+      Developed a structured editorial research and interview outreach pipeline
+      for Börsen-Zeitung, identifying prospective interviewees across
+      international financial institutions, technology companies, industrial
+      sectors and investment organisations.
+
+
+      The project combined company research, executive profiling, industry
+      analysis, preliminary screening of existing editorial coverage and the
+      development of original interview angles.
+
+
+      Each prospective interview was assessed according to its editorial
+      relevance, topical significance, language suitability and anticipated
+      accessibility. The resulting database included proposed headlines, central
+      research questions, supporting sources and professional outreach channels.
+
+
+      The initiative was designed to support the development of English-language
+      interviews and research-led financial journalism with an international
+      focus.
     featured: false
 timeline: []
 ---
