@@ -107,7 +107,7 @@ const categories = [
           categories.map((category, index) => (
             <a
               class="practice-tile"
-              href={`#practice-${category.id}`}
+              href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/pages/${category.slug}/`}
               style={`--order: ${index}`}
             >
               <div class="tile-top">
