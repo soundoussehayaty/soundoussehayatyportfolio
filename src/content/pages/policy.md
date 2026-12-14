@@ -1,6 +1,7 @@
 ---
 title: Policy & Public Affairs
 description: Political analysis, policy research and institutional affairs.
+number: "01"
 capabilities:
   - Policy Research
   - Political Analysis
@@ -8,8 +9,9 @@ capabilities:
   - Political Risk
   - Qualitative Research
   - Public Affairs
+projects: []
+timeline: []
 ---
-
 ## Areas of interest
 
 Political economy, public policy, institutional power and international affairs.
