@@ -1,0 +1,38 @@
+const pages = defineCollection({
+  loader: glob({
+    pattern: '*.md',
+    base: './src/content/pages',
+  }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    number: z.string().optional(),
+    marginalia: z.string().optional(),
+
+    capabilities: z.array(z.string()).default([]),
+
+    projects: z.array(
+      z.object({
+        title: z.string(),
+        category: z.string().optional(),
+        summary: z.string(),
+        description: z.string().optional(),
+        status: z.string().optional(),
+        year: z.string().optional(),
+        url: z.string().optional(),
+        featured: z.boolean().default(false),
+      }),
+    ).default([]),
+
+    timeline: z.array(
+      z.object({
+        date: z.string(),
+        title: z.string(),
+        description: z.string().optional(),
+        url: z.string().optional(),
+      }),
+    ).default([]),
+  }),
+});
+
+export const collections = { posts, featured, work, pages };
