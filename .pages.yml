@@ -228,10 +228,20 @@ content:
             label: Project category
             type: string
 
+         
           - name: summary
             label: Short description
             type: text
             required: true
+
+          - name: cover
+            label: Project photograph
+            type: image
+
+          - name: coverAlt
+            label: Photograph description
+            type: string
+
 
           - name: description
             label: Expandable description
