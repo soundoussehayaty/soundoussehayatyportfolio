@@ -79,5 +79,121 @@ projects:
     status: Completed
     url: https://docs.google.com/document/d/1W9mrkB_M4l5cKUV8O27N5JsFZdMN_Hx0eOK3FRTiZjI/edit?usp=sharing
     featured: true
+  - title: Youth, Protest, and the Crisis of Representation in Morocco
+    summary: >-
+      An independent investigation into Morocco’s 2025 youth mobilisation,
+      political representation and the institutional limits of civic resistance.
+    cover: /soundoussehayatyportfolio/AP25275747353553.jpg
+    coverAlt: Morocco, Thursday, Oct. 2, 2025. © Mosa'ab Elshamy, AP
+    description: >-
+      Initiated in September 2025 in response to Morocco’s Gen Z 212 protest
+      movement, this independent research project examines the relationship
+      between youth mobilisation, political representation and authoritarian
+      continuity.
+
+
+      The investigation situates contemporary protests within the longer history
+      of Moroccan political institutions, examining recurring cycles of
+      mobilisation, socioeconomic grievances, public trust and the limits of
+      institutional change.
+
+
+      As lead researcher and project coordinator, I developed the research
+      framework and assembled an extensive body of academic literature,
+      documentary evidence, political statements, media coverage and digital
+      protest materials. The project incorporates qualitative interviews,
+      testimony analysis and digital ethnography, alongside historical and
+      comparative political analysis.
+
+
+      The research also explores documentary filmmaking as a means of recording
+      civic experiences and communicating political research beyond conventional
+      academic formats.
+
+
+      Particular attention is given to research ethics, the preservation of
+      digital evidence and the protection of contributors and research
+      participants.
+
+
+      Access to the underlying research materials is currently restricted to
+      protect the privacy and safety of contributors. Certain contributions have
+      been withdrawn from public dissemination, and identifying information has
+      been withheld in accordance with research ethics and confidentiality
+      considerations.
+    status: Redacted
+    year: oct 2025
+    featured: true
+  - title: Here for Labour, Not for Life
+    category: comparative research
+    summary: >-
+      A comparative study of labour migration and migrant incorporation in
+      Germany, France and Italy, from historical recruitment programmes to
+      contemporary migration policy.
+    cover: /soundoussehayatyportfolio/Screenshot 2026-12-16 at 01.51.01.png
+    description: >-
+      An independent comparative research project examining the relationship
+      between economic demand, labour migration and political membership in
+      Europe.
+
+
+      The research traces German labour-migration policy from the 1961
+      recruitment agreement with Turkey through the recruitment restrictions of
+      the 1970s, subsequent return programmes and contemporary skilled-labour
+      migration policies.
+
+
+      France and Italy provide comparative cases through their historical return
+      policies, shortage-occupation regimes and contemporary labour-recruitment
+      programmes.
+
+
+      Drawing primarily on legislation, government documents and labour-market
+      evidence, the project combines historical institutional analysis with
+      comparative political economy.
+
+
+      Its theoretical framework brings together Michael Piore’s theory of
+      segmented labour markets, Bridget Anderson’s concept of the community of
+      value and Abdelmalek Sayad’s sociology of migration.
+
+
+      The research is currently being developed as an independent academic
+      paper.
+    year: aug 2026
+    featured: false
+  - title: " Thesis  Open Democracy as Performance: Can Deliberation Survive the Politics of Spectacle?"
+    summary: >-
+      In a world saturated by images and spectacles. Democracy is increasingly
+      unfolding as a performance rather than a practice of collective reasoning.
+      The democratic endeavor has long been tied to the promise of deliberation;
+      the idea that legitimacy arises when citizens freely exchange arguments,
+      exposing power to the discipline of reason
+    cover: /soundoussehayatyportfolio/Screenshot 2026-12-16 at 01.56.12.png
+    description: >-
+      Originally developed during my earlier semesters of Political Science at
+      Goethe University Frankfurt, this paper examines the transformation of
+      democratic deliberation under the conditions of contemporary media and
+      political spectacle.
+
+
+      Drawing on Jürgen Habermas’s theory of the public sphere, the paper
+      investigates how digital virality, commercial pressures on journalism and
+      the aestheticisation of political communication reshape the conditions
+      under which public opinion is formed.
+
+
+      Through theoretical analysis informed by democratic and media theory, it
+      questions whether meaningful deliberation can survive when political
+      visibility and public performance increasingly compete with substantive
+      political discourse.
+
+
+      The paper was subsequently made available as an open-access academic
+      publication through Zenodo and is accessible in full through its DOI.
+    status: Published · Open Access
+    year: Feb. 2025
+    url: https://doi.org/10.5281/zenodo.17218130
+    featured: false
 timeline: []
 ---
