@@ -4,7 +4,21 @@ description: >-
   Independent and collaborative research across political science and the social
   sciences.
 number: "04"
-capabilities: []
+capabilities:
+  - Research Design
+  - Methodological Development
+  - Qualitative & Interpretative Social Research
+  - Ethnographic Research
+  - Institutional Analysis
+  - Comparative Policy
+  - Quantitative & Descriptive Data Analysis
+  - Questionnaire Design
+  - Primary-Source Research
+  - Multilingual Literature
+  - Machine-Learning Experimentation
+  - Computational Research
+  - Sensitive Data Handling
+  - Critical Evaluation of Research Methods
 projects:
   - title: "Generative AI and Work: Substitution versus Augmentation"
     category: "Academic Research "
@@ -464,3 +478,6 @@ projects:
     featured: false
 timeline: []
 ---
+My research begins with questions rather than a commitment to a particular methodology. Depending on the problem, I work with theoretical literature, institutional documents, observational material or empirical data.
+
+My interests lie particularly in the relationship between political institutions, economic structures and individual agency, including how technological change reshapes these relationships.
