@@ -241,5 +241,146 @@ projects:
     year: Apr 2025
     url: https://doi.org/10.5281/zenodo.17218163
     featured: false
+  - title: >-
+      Alienation and the Illusion of Freedom in Capitalism: How Does Alienation
+      Shape Modern Life Under Capitalism?
+    category: University Research & Academic Writing
+    summary: >-
+      In a world dominated by profit-driven systems, the concept of alienation
+      offers a critical framework for understanding the pervasive sense of
+      disconnection and emptiness that characterizes modern life. Karl Marx's
+      initial critique of alienation has only become more relevant as capitalism
+      expands into every corner of human existence, from the gig economy to the
+      commodification of culture.
+    cover: /soundoussehayatyportfolio/Konstantin-Yuon-New-Planet-1921.jpg
+    description: >-
+      Originally developed during my earlier semesters of Political Science at
+      Goethe University Frankfurt, this paper revisits the Marxist concept of
+      alienation in the context of contemporary capitalism.
+
+
+      Drawing on Karl Marx, Erich Fromm, Herbert Marcuse, Byung-Chul Han and
+      Christian Fuchs, the paper examines how alienation manifests beyond
+      traditional industrial labour, extending into consumption, digital culture
+      and everyday social relations.
+
+
+      It considers the relationship between individual freedom and economic
+      necessity, with particular attention to self-exploitation and the
+      commodification of human experience.
+
+
+      Through a theoretical analysis of classical and contemporary critical
+      thought, the paper investigates whether the apparent expansion of
+      individual choice has overcome alienation or merely transformed the
+      conditions under which it occurs.
+
+
+      The completed work was subsequently published through Zenodo and is
+      publicly accessible through its DOI.
+    status: Published · Open Access
+    year: Dec. 2024
+    url: https://doi.org/10.5281/zenodo.17218143
+    featured: false
+  - title: >-
+      Emotional Legacies in International Relation: Collective Trauma and The
+      Shaping of World Politics
+    category: University Research & Academic Writing
+    summary: >-
+      An examination of how collective trauma, historical memory and the
+      legacies of violence shape international relations.
+    cover: /soundoussehayatyportfolio/Korean-War Memorial.png
+    description: >-
+      Originally developed during my earlier semesters of Political Science at
+      Goethe University Frankfurt, this paper examines collective trauma as an
+      enduring force in international relations.
+
+
+      Through a theory-guided analysis of historical and contemporary cases, the
+      research explores how collective experiences of violence influence
+      political identity, institutional memory and relations between states.
+
+
+      The paper considers the political aftermath of the Bali bombings and the
+      enduring legacies of colonialism in India, examining how collective
+      suffering is preserved through public memory and translated into political
+      discourse, policy and diplomacy.
+
+
+      By bringing together international relations theory and the study of
+      collective memory, the work considers the emotional and historical
+      dimensions of political behaviour beyond conventional explanations centred
+      on material interests.
+
+
+      The completed paper was subsequently published through Zenodo and is
+      publicly accessible through its DOI.
+    status: Published · Open Access
+    year: Jul. 2025
+    url: https://doi.org/10.5281/zenodo.17218096
+    featured: false
+  - title: >-
+      Exploring Reproductive Rituals: How do sexual initiation rites shape
+      social identity and power across different cultures?
+    category: University Research & Academic Writing
+    summary: >-
+      A comparative study of initiation rituals, gender relations and the
+      construction of social identity across cultures.
+    cover: /soundoussehayatyportfolio/dsc-8597.jpg
+    description: >-
+      Originally developed during my earlier semesters at Goethe University
+      Frankfurt, this paper examines how sexual initiation rituals shape gender,
+      social identity and cultural belonging.
+
+
+      Through a comparative analysis of male circumcision ceremonies and female
+      menarcheal rituals, the paper investigates how biological transitions
+      acquire different social meanings and how these meanings influence
+      individual autonomy, gender expectations and inclusion within communities.
+
+
+      Drawing on anthropological and postcolonial scholarship, the research
+      considers the relationship between bodily practices, cultural authority
+      and the reproduction of social hierarchies.
+
+
+      Rather than approaching initiation rituals as static traditions, the paper
+      examines them as evolving cultural practices through which societies
+      negotiate identity, sexuality and power.
+
+
+      The completed work was subsequently published through Zenodo and is
+      publicly accessible through its DOI.
+    year: Oct. 2024
+    url: https://doi.org/10.5281/zenodo.17218105
+    featured: false
+  - title: The Manipulation of Needs and the Illusion of Freedom
+    summary: >-
+      A theoretical inquiry into manufactured needs, consumer society and the
+      capitalist conception of freedom.
+    coverAlt: Theoretical Think Piece
+    description: >-
+      Originally conceived as part of my first-semester academic research on
+      alienation at Goethe University Frankfurt, this work was subsequently
+      developed into a standalone theoretical think piece.
+
+
+      The piece examines the relationship between individual freedom and the
+      social production of needs, questioning whether the ability to choose
+      necessarily constitutes genuine autonomy when the desires informing those
+      choices are themselves shaped by external forces.
+
+
+      Building on the philosophical traditions of Hegel, Erich Fromm and Herbert
+      Marcuse, the work considers advertising, consumer culture and the
+      multiplication of needs as mechanisms through which individual preferences
+      are socially and economically constructed.
+
+
+      It extends my earlier academic investigation of alienation into a broader
+      theoretical reflection on desire, autonomy and the conditions of human
+      freedom.
+    url: https://soundoussehayaty.substack.com/p/the-manipulation-of-needs-and-the
+    featured: false
 timeline: []
 ---
