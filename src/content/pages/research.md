@@ -163,6 +163,7 @@ projects:
     year: aug 2026
     featured: false
   - title: " Thesis  Open Democracy as Performance: Can Deliberation Survive the Politics of Spectacle?"
+    category: University Research & Academic Writing
     summary: >-
       In a world saturated by images and spectacles. Democracy is increasingly
       unfolding as a performance rather than a practice of collective reasoning.
@@ -194,6 +195,51 @@ projects:
     status: Published · Open Access
     year: Feb. 2025
     url: https://doi.org/10.5281/zenodo.17218130
+    featured: false
+  - title: >-
+      Imagining a Democracy Beyond Capitalism: Redistribution, Welfare, and the
+      Civic Duty of Labor
+    category: University Research & Academic Writing
+    summary: >-
+      By combining theoretical perspectives, empirical evidence, and historical
+      illustration. This work attempts to answer the questions: to what extent
+      does invisibility and inequality hinder democratic participation? In what
+      ways can redistribution and civic
+
+      responsibility be redefined as fundamental elements of a democratic
+      post-capitalist society? And how might democracy be reimagined in the
+      context of economic equality, free from
+
+      material pressure and compulsion?
+    cover: /soundoussehayatyportfolio/width-600_OLL4Q78.jpg
+    description: >-
+      Originally developed during my earlier semesters of Political Science at
+      Goethe University Frankfurt, this paper examines the relationship between
+      democratic participation, material equality and economic organisation.
+
+
+      Drawing on democratic theory and critical political economy, it questions
+      whether substantive political equality can be realised within institutions
+      shaped by economic hierarchies.
+
+
+      The paper explores redistribution, welfare and civic labour as possible
+      foundations for an alternative conception of democracy. Rather than
+      treating equality solely as an outcome of redistribution, it considers
+      equality as a social and political relationship through which democratic
+      participation becomes possible.
+
+
+      The work also examines freedom in relation to collective responsibility,
+      challenging the separation between economic organisation and democratic
+      life.
+
+
+      The completed paper was subsequently published through Zenodo and is
+      publicly accessible in full through its DOI.
+    status: Published · Open Access
+    year: Apr 2025
+    url: https://doi.org/10.5281/zenodo.17218163
     featured: false
 timeline: []
 ---
