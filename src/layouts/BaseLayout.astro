@@ -1,39 +1,224 @@
+
 ---
 interface Props {
   title?: string;
   description?: string;
   image?: string;
+  imageAlt?: string;
+  noindex?: boolean;
 }
 
 const {
   title = 'Soundousse Hayaty',
-  description = 'An interdisciplinary portfolio of research, political analysis, editorial work and professional practice.',
+  description = 'Explore the academic and professional portfolio of Soundousse Hayaty, covering political research, public policy, journalism, strategic consulting, business intelligence and digital projects.',
   image,
+  imageAlt = 'Soundousse Hayaty — Research, Writing & Strategy',
+  noindex = false,
 } = Astro.props;
+
+const siteName = 'Soundousse Hayaty';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
-const canonical = new URL(
-  Astro.url.pathname,
-  Astro.site ?? Astro.url,
+const siteOrigin = Astro.site
+  ?? new URL('https://soundoussehayaty.github.io');
+
+const homepage = new URL(
+  `${base}/`,
+  siteOrigin,
 ).toString();
 
+const canonical = new URL(
+  Astro.url.pathname,
+  siteOrigin,
+).toString();
+
+const isHomepage =
+  Astro.url.pathname.replace(/\/$/, '') === base;
+
+const seoTitle =
+  isHomepage && (title === siteName || title === 'Home')
+    ? 'Soundousse Hayaty — Research, Writing & Strategy'
+    : title.toLowerCase().includes(siteName.toLowerCase())
+      ? title
+      : `${title} — ${siteName}`;
+
+function resolveImage(path: string) {
+  if (/^https?:\/\//i.test(path)) {
+    return path;
+  }
+
+  if (base && path.startsWith(`${base}/`)) {
+    return new URL(path, siteOrigin).toString();
+  }
+
+  return new URL(
+    `${base}/${path.replace(/^\/+/, '')}`,
+    siteOrigin,
+  ).toString();
+}
+
 const ogImage = image
-  ? new URL(image, Astro.site ?? Astro.url).toString()
+  ? resolveImage(image)
   : undefined;
+
+const personId = `${homepage}#person`;
+const websiteId = `${homepage}#website`;
+
+const person = {
+  '@type': 'Person',
+  '@id': personId,
+  name: 'Soundousse Hayaty',
+  givenName: 'Soundousse',
+  familyName: 'Hayaty',
+  url: homepage,
+
+  description:
+    'Political Science student and interdisciplinary researcher working across political economy, social research, public policy, journalism and strategic analysis.',
+
+  affiliation: {
+    '@type': 'CollegeOrUniversity',
+    name: 'Goethe University Frankfurt',
+    url: 'https://www.goethe-university-frankfurt.de/',
+  },
+
+  knowsAbout: [
+    'Political Science',
+    'Sociology',
+    'Political Economy',
+    'Public Policy',
+    'International Relations',
+    'Comparative Politics',
+    'Qualitative Research',
+    'Ethnographic Research',
+    'Empirical Social Research',
+    'Institutional Analysis',
+    'European Migration Policy',
+    'Artificial Intelligence and Society',
+    'Algorithmic Bias',
+    'Digital Governance',
+    'Strategic Research',
+    'Market Intelligence',
+    'Stakeholder Analysis',
+    'Corporate Communications',
+    'Business Development',
+    'Business Intelligence',
+    'Data Analysis',
+    'Reporting Automation',
+    'Financial Journalism',
+  ],
+
+  knowsLanguage: [
+    'English',
+    'German',
+    'French',
+    'Arabic',
+  ],
+
+  sameAs: [
+    'https://orcid.org/0009-0008-2687-9283',
+  ],
+
+  ...(isHomepage && ogImage ? { image: ogImage } : {}),
+};
+
+const website = {
+  '@type': 'WebSite',
+  '@id': websiteId,
+  name: siteName,
+  url: homepage,
+  description:
+    'Academic research, publications, strategic consulting, journalism and professional projects by Soundousse Hayaty.',
+  inLanguage: 'en',
+  creator: {
+    '@id': personId,
+  },
+};
+
+const webpage = {
+  '@type': isHomepage ? 'ProfilePage' : 'WebPage',
+  '@id': `${canonical}#webpage`,
+  url: canonical,
+  name: seoTitle,
+  description: description,
+  inLanguage: 'en',
+
+  isPartOf: {
+    '@id': websiteId,
+  },
+
+  ...(isHomepage
+    ? {
+        mainEntity: {
+          '@id': personId,
+        },
+      }
+    : {
+        author: {
+          '@id': personId,
+        },
+      }),
+};
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    person,
+    website,
+    webpage,
+  ],
+};
+
+const jsonLd = JSON.stringify(structuredData)
+  .replace(/</g, '\\u003c');
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
-    <meta name="author" content="Soundousse Hayaty" />
-    <meta name="generator" content={Astro.generator} />
 
-    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
-    <link rel="canonical" href={canonical} />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>{seoTitle}</title>
+
+    <meta
+      name="description"
+      content={description}
+    />
+
+    <meta
+      name="author"
+      content="Soundousse Hayaty"
+    />
+
+    <meta
+      name="generator"
+      content={Astro.generator}
+    />
+
+    <meta
+      name="robots"
+      content={
+        noindex
+          ? 'noindex, follow'
+          : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+      }
+    />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href={`${base}/favicon.svg`}
+    />
+
+    <link
+      rel="canonical"
+      href={canonical}
+    />
 
     <link
       rel="alternate"
@@ -48,25 +233,94 @@ const ogImage = image
       href={`${base}/sitemap-index.xml`}
     />
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Soundousse Hayaty" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
-    <meta property="og:locale" content="en_GB" />
+    <!-- Open Graph metadata -->
 
-    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta
+      property="og:type"
+      content="website"
+    />
+
+    <meta
+      property="og:site_name"
+      content={siteName}
+    />
+
+    <meta
+      property="og:title"
+      content={seoTitle}
+    />
+
+    <meta
+      property="og:description"
+      content={description}
+    />
+
+    <meta
+      property="og:url"
+      content={canonical}
+    />
+
+    <meta
+      property="og:locale"
+      content="en_GB"
+    />
+
+    {ogImage && (
+      <meta
+        property="og:image"
+        content={ogImage}
+      />
+    )}
+
+    {ogImage && (
+      <meta
+        property="og:image:alt"
+        content={imageAlt}
+      />
+    )}
+
+    <!-- Social media previews -->
 
     <meta
       name="twitter:card"
-      content={ogImage ? 'summary_large_image' : 'summary'}
+      content={
+        ogImage
+          ? 'summary_large_image'
+          : 'summary'
+      }
     />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
 
-    {ogImage && <meta name="twitter:image" content={ogImage} />}
+    <meta
+      name="twitter:title"
+      content={seoTitle}
+    />
 
-    <title>{title}</title>
+    <meta
+      name="twitter:description"
+      content={description}
+    />
+
+    {ogImage && (
+      <meta
+        name="twitter:image"
+        content={ogImage}
+      />
+    )}
+
+    {ogImage && (
+      <meta
+        name="twitter:image:alt"
+        content={imageAlt}
+      />
+    )}
+
+    <!-- Structured personal and website identity -->
+
+    <script
+      type="application/ld+json"
+      set:html={jsonLd}
+    ></script>
+
   </head>
 
   <body>
