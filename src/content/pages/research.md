@@ -358,6 +358,7 @@ projects:
     summary: >-
       A theoretical inquiry into manufactured needs, consumer society and the
       capitalist conception of freedom.
+    cover: /soundoussehayatyportfolio/v5VgrlW4BBG5KMisBGy-meuAt-zK6XOAwninif8KaKvCWH4B8veDQyKiwUY9O-AGIjK4aRyMw97xUP-ua4FgOB4DjlanEOMMmNUnGmYL9_0FsCqbsqajfw4N71QXuNvW8E789dyxkfZ17EC-yKI04U1C0ptljHZLWRcur1Ar_N7cdydAqvo5IjYdFcXOMxFR.jpeg
     coverAlt: Theoretical Think Piece
     description: >-
       Originally conceived as part of my first-semester academic research on
@@ -381,6 +382,85 @@ projects:
       theoretical reflection on desire, autonomy and the conditions of human
       freedom.
     url: https://soundoussehayaty.substack.com/p/the-manipulation-of-needs-and-the
+    featured: false
+  - title: The Social Architecture of Everyday Space
+    category: Ethnographic & Qualitative Research
+    summary: >-
+      An ethnographic observation of how social and spatial boundaries emerge
+      through everyday interactions in a shared university environment.
+    cover: /soundoussehayatyportfolio/images.jpeg
+    description: >-
+      Conducted as part of my studies in interpretative social research at
+      Goethe University Frankfurt, this ethnographic study examines the
+      situational production of social and spatial boundaries within a shared
+      university environment.
+
+
+      Through open observation and structured fieldnotes, I examined patterns of
+      seating, group formation, interaction, individual occupation of shared
+      spaces and the informal negotiation of social boundaries.
+
+
+      Particular attention was given to how personal belongings, headphones,
+      ongoing activities and existing group arrangements influenced
+      accessibility and interaction within the space.
+
+
+      The study also involved methodological reflection on the observer's
+      position, the distinction between observation and interpretation, and the
+      limitations of ethnographic evidence.
+    status: Completed · University Research
+    year: "2026"
+    featured: false
+  - title: Medieval Philosophy and Aristotelian Thought
+    category: Academic Research Support
+    summary: >-
+      Academic research support involving multilingual primary-source analysis,
+      critical editions and philosophical scholarship on Averroes and
+      Aristotelian thought.
+    cover: /soundoussehayatyportfolio/irp20-733-414-2.jpg
+    description: >-
+      Academic research support for a doctoral research project associated with
+      the Institute of Philosophy at Goethe University Frankfurt.
+
+
+      My contribution involves multilingual literature searches, the comparative
+      examination of primary philosophical sources and critical editions,
+      bibliographic verification and the preparation of structured research
+      dossiers.
+
+
+      The research engages with medieval philosophy, particularly Averroes and
+      the Aristotelian philosophical tradition, tracing conceptual relationships
+      across historical texts and scholarly interpretations.
+
+
+      The work requires careful source evaluation, terminological precision and
+      the organisation of complex philosophical material across linguistic and
+      intellectual traditions.
+    status: Ongoing · Doctoral Research Support
+    year: Mar. 2026–Present
+    featured: false
+  - title: Conditional Belonging in Europe
+    category: Empirical Research Design
+    summary: >-
+      A questionnaire-based research design examining citizenship, migration and
+      the conditions of institutional and social inclusion in Europe.
+    cover: /soundoussehayatyportfolio/25fae17251c9ebdb15e5cedc25c942990ab5fffa.jpeg
+    description: >-
+      An empirical social research project in development examining the
+      relationship between citizenship, migration and institutional inclusion in
+      Europe.
+
+
+      The project focuses on the development of a questionnaire-based research
+      design through which questions of belonging and political membership can
+      be investigated empirically.
+
+
+      It represents an extension of my broader research interests in migration
+      and institutional inequality towards empirical investigation and the
+      operationalisation of sociological research concepts.
     featured: false
 timeline: []
 ---
